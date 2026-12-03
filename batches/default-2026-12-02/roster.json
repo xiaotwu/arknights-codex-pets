@@ -51,7 +51,7 @@
         },
         "metadataStatus": "verified"
       },
-      "status": "standard-rows-in-progress",
+      "status": "standard-ready-look-pending",
       "illustration": "official-default",
       "pet_id": null,
       "share_url": null,
@@ -60,8 +60,8 @@
       "stages": {
         "source": "verified",
         "base": "accepted",
-        "standardRows": "idle/waving/jumping/waiting source-accepted; runs need joint repair",
-        "lookDirections": "pending",
+        "standardRows": "assembled-and-parent-reviewed",
+        "lookDirections": "cardinals pending",
         "finalValidation": "pending",
         "nativeCreation": "pending",
         "publication": "pending"
@@ -69,7 +69,30 @@
       "action": "create-new",
       "id": "siege",
       "libraryPageId": "page_d2c26e679f688191851e50ac44908985",
-      "base_sha256": "de065ef8f496ecb91437b81c272fac71538be04217b63543c14367ea29e574e5"
+      "base_sha256": "de065ef8f496ecb91437b81c272fac71538be04217b63543c14367ea29e574e5",
+      "acceptedNonrunSources": {
+        "idle": "ec9fe539dfbe32d83676392c61d5748a60c1f40f917715dc053b15c9dc1b589e",
+        "waving": "1d1afc55b062b1a3c1c2d4efdd67c9b52ed3632781f192f4a98122e08180fce4",
+        "jumping": "71c9791016aa8e5bf38446084cc2bc6b969b6b433b96f3359e33ed5459bb5442",
+        "failed": "dd30754bbe4b083b7d5c049336ddcb006279fc2ba3a822f32d3e048cb47d1dbc",
+        "waiting": "005220337be60e3b6c37913246e97d81f97c3934eb73083193d4f2c1e2d6c4c8",
+        "running": "d7ca5ae4085918aa5d6e043b8dde13a60c9cfd07a59df314410fcfff5caae97a",
+        "review": "19f11bc3f51d6f4f3aff638953c6e3453e4906b9bfa2bcdd887d84ef9b3c7f6f"
+      },
+      "sourceLibraryPageId": "page_d2c26e679f688191851e50ac44908985",
+      "acceptedRowSources": {
+        "running-right": {
+          "sha256": "0ee5be75d5cad5fddab2934c05551f93285f18235e3e4c3d24aead35228ace91",
+          "method": "User-authorized source-specific limb layers/joint binding; body registered; independent pixel recheck passed",
+          "scope": "source only"
+        },
+        "running-left": {
+          "sha256": "d52d2146a035ae35c476dffed13d81bc7d5e436901ff482868a7640ac8c067cb",
+          "method": "Independent left-facing source-specific user-authorized rig, fixed body registration, independent pixel review passed",
+          "scope": "source only"
+        }
+      },
+      "standard_sha256": "397c14ccebc5ce9da5617ef53777eb0626a44ccacf431916e69983492a07f399"
     },
     {
       "name": "风笛",
@@ -97,7 +120,7 @@
         },
         "metadataStatus": "verified"
       },
-      "status": "base-ready",
+      "status": "standard-rows-in-progress",
       "illustration": "official-default",
       "pet_id": null,
       "share_url": null,
@@ -106,7 +129,7 @@
       "stages": {
         "source": "verified",
         "base": "accepted",
-        "standardRows": "pending",
+        "standardRows": "idle/waving/waiting/jumping source accepted; other rows pending",
         "lookDirections": "pending",
         "finalValidation": "pending",
         "nativeCreation": "pending",
@@ -115,7 +138,25 @@
       "action": "create-new",
       "id": "bagpipe",
       "libraryPageId": "page_ccf0d4105998819198cd817079013562",
-      "base_sha256": "110b6e6b614f03ad91a2547e9d9d35d12a3183294bde1a557264398cb528174f"
+      "base_sha256": "110b6e6b614f03ad91a2547e9d9d35d12a3183294bde1a557264398cb528174f",
+      "acceptedRowSources": {
+        "idle": {
+          "sha256": "00ebefad3c17423ea8ff4cb390dcacbee76495276cf7b6562f4411cbd2697674",
+          "scope": "source only"
+        },
+        "waving": {
+          "sha256": "3f8d5239cf53276744f9447b42a223b8ae4614c70c6acd1840a851b3e8eb51c8",
+          "scope": "source only"
+        },
+        "waiting": {
+          "sha256": "b8131570e12c88b56cec8332915d8a5a0c853062330f1ac27379d178cb2ce1ee",
+          "scope": "source only"
+        },
+        "jumping": {
+          "sha256": "6425dec9be63e0103d294d497e0fe9e3ebd975cc1a085caa2659c3da7ce8cd5f",
+          "scope": "source only"
+        }
+      }
     },
     {
       "name": "嵯峨",
@@ -6771,7 +6812,7 @@
         "finalBlockingFindings": []
       },
       "standard_sha256": "4ccfe3c36015a7554c5b6a8ab789fa6d3377875737f54e9e6000e05d19824a8d",
-      "final_sha256": "e079bc0e40099485e5990f9c3d476ac75c0192064d7447f08620e694bfd3a878",
+      "final_sha256": "bfe8788b6990130dd8a0de1315f39b40109b5f10752a386c3729f4533d537e6f",
       "stored_rgba_matches": true,
       "publication": {
         "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1",
@@ -6784,10 +6825,12 @@
           "assetVersion": "1796271664751",
           "published": true,
           "spritesheetSha256": "2abf7311159ce899f4b7e23d17013ffa798cce6813817d7636ba2d61362a3506",
-          "downloadedRgbaMatchesFinalPng": true
+          "downloadedRgbaMatchesFinalPng": true,
+          "pendingSpriteUpdate": true,
+          "pendingSha256": "bfe8788b6990130dd8a0de1315f39b40109b5f10752a386c3729f4533d537e6f"
         },
         "repository": {
-          "state": "pushed-and-remote-verified",
+          "state": "edge-repair-staged-pending-push",
           "artCommit": "2e6064cb8d76309904d22a818f827f0efbab42c7",
           "catalog": "CATALOG.md",
           "catalogChinese": "CATALOG.zh-CN.md"
@@ -6823,7 +6866,19 @@
         "portrait": "amiya-portrait.png",
         "codexPackage": "codex/amiya"
       },
-      "postCleanupResume": "All publication targets verified; do not regenerate/recreate. Preserve selected Pet and use canonical repository assets."
+      "postCleanupResume": "All publication targets verified; do not regenerate/recreate. Preserve selected Pet and use canonical repository assets.",
+      "edgeRepair": {
+        "state": "native-stored-pixels-verified-GitHub-staged-site-pending",
+        "candidateSha256": "bfe8788b6990130dd8a0de1315f39b40109b5f10752a386c3729f4533d537e6f",
+        "repairRun": "work/bulk-default-20261202/amiya-edge-repair",
+        "publishedBeforeSha256": "e079bc0e40099485e5990f9c3d476ac75c0192064d7447f08620e694bfd3a878",
+        "alphaAndRegistrationUnchanged": true,
+        "all73FramesThreeMatteReviewed": true,
+        "nativeStableId": "pet_6b10e53e71248191a292f466a6c7ef16",
+        "storedRgbaMatches": true,
+        "normalColorCoresPreserved": true,
+        "publicShareRefreshed": true
+      }
     },
     {
       "name": "天火",
@@ -12377,5 +12432,13 @@
     "initialSelectedPetId": "pet_6b10e53e71248191a292f466a6c7ef16",
     "initialSelectionCompleted": true,
     "future": "Preserve current selection for later new/updated characters unless user changes this policy."
+  },
+  "edgePolicy": {
+    "requiredByUser": true,
+    "requestedAt": "2026-12-02 America/Los_Angeles",
+    "scope": "All final encoded frames and high-resolution portraits",
+    "noVisibleColoredOutlines": true,
+    "proof": "Actual black/white/grey composites, native-size and edge crops; distinguish hidden RGB and legitimate material colors",
+    "gate": "Do not publish with visible colored edge contamination; one bundled final despill per final atlas, revalidate exact bytes and visually inspect after cleanup."
   }
 }
