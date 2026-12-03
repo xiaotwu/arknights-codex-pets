@@ -51,7 +51,7 @@
         },
         "metadataStatus": "verified"
       },
-      "status": "base-ready",
+      "status": "standard-rows-in-progress",
       "illustration": "official-default",
       "pet_id": null,
       "share_url": null,
@@ -60,7 +60,7 @@
       "stages": {
         "source": "verified",
         "base": "accepted",
-        "standardRows": "pending",
+        "standardRows": "idle/waving/jumping/waiting source-accepted; runs need joint repair",
         "lookDirections": "pending",
         "finalValidation": "pending",
         "nativeCreation": "pending",
@@ -6664,7 +6664,7 @@
         },
         "metadataStatus": "verified"
       },
-      "status": "published-cleanup-pending",
+      "status": "published-archived-permanent-disposal-pending",
       "illustration": "official-default",
       "pet_id": "pet_6b10e53e71248191a292f466a6c7ef16",
       "share_url": "https://chatgpt.com/s/sharepet_6b10e5506bac8191bcf7910562ae8b61",
@@ -6678,7 +6678,8 @@
         "lookDirections": "final-verified-and-blind-passed",
         "finalValidation": "passed",
         "nativeCreation": "created-selected-readback-verified",
-        "publication": "Native/Library/GitHub/site verified; final site-package cleanup pending"
+        "publication": "Native/Library/GitHub/site verified",
+        "cleanup": "Sources/QA/site-package/download-kit archived; scratch moved to dedicated Trash, irreversible disposal pending"
       },
       "charId": "char_002_amiya",
       "action": "create-new",
@@ -6808,7 +6809,14 @@
           "trash": "/Users/xiaotwu/.Trash/arknights-amiya-delivery-2026-12-02",
           "permanentDisposal": false
         },
-        "batchTotalLogicalTrashBytes": 216539535
+        "batchTotalLogicalTrashBytes": 218987999,
+        "sitePackageAndDownload": {
+          "state": "moved-to-dedicated-Trash",
+          "logicalBytes": 2448464,
+          "allocatedBytes": 2457600,
+          "trash": "/Users/xiaotwu/.Trash/arknights-amiya-site-2026-12-02",
+          "permanentDisposal": false
+        }
       },
       "canonicalFiles": {
         "fullPng": "amiya.png",
@@ -12344,7 +12352,10 @@
     "validatedPetVariants": 1,
     "fullyPublishedAndCleanedJobs": 0,
     "nativePetVariantsVerified": 1,
-    "remainingArtworkJobs": 328
+    "remainingArtworkJobs": 328,
+    "fullyPublishedJobs": 1,
+    "archivedAndScratchMovedJobs": 1,
+    "permanentDisposalPendingJobs": 1
   },
   "manualGaitAuthorization": {
     "authorized": true,
