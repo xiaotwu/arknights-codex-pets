@@ -51,16 +51,25 @@
         },
         "metadataStatus": "verified"
       },
-      "status": "queued",
+      "status": "base-ready",
       "illustration": "official-default",
       "pet_id": null,
       "share_url": null,
       "englishName": "Siege",
       "charId": "char_112_siege",
       "stages": {
-        "source": "verified"
+        "source": "verified",
+        "base": "accepted",
+        "standardRows": "pending",
+        "lookDirections": "pending",
+        "finalValidation": "pending",
+        "nativeCreation": "pending",
+        "publication": "pending"
       },
-      "action": "create-new"
+      "action": "create-new",
+      "id": "siege",
+      "libraryPageId": "page_d2c26e679f688191851e50ac44908985",
+      "base_sha256": "de065ef8f496ecb91437b81c272fac71538be04217b63543c14367ea29e574e5"
     },
     {
       "name": "风笛",
@@ -88,16 +97,25 @@
         },
         "metadataStatus": "verified"
       },
-      "status": "queued",
+      "status": "base-ready",
       "illustration": "official-default",
       "pet_id": null,
       "share_url": null,
       "englishName": "Bagpipe",
       "charId": "char_222_bpipe",
       "stages": {
-        "source": "verified"
+        "source": "verified",
+        "base": "accepted",
+        "standardRows": "pending",
+        "lookDirections": "pending",
+        "finalValidation": "pending",
+        "nativeCreation": "pending",
+        "publication": "pending"
       },
-      "action": "create-new"
+      "action": "create-new",
+      "id": "bagpipe",
+      "libraryPageId": "page_ccf0d4105998819198cd817079013562",
+      "base_sha256": "110b6e6b614f03ad91a2547e9d9d35d12a3183294bde1a557264398cb528174f"
     },
     {
       "name": "嵯峨",
@@ -6646,7 +6664,7 @@
         },
         "metadataStatus": "verified"
       },
-      "status": "generating",
+      "status": "repairing-gait",
       "illustration": "official-default",
       "pet_id": null,
       "share_url": null,
@@ -6655,15 +6673,74 @@
       "id": "amiya",
       "stages": {
         "source": "verified",
-        "base": "ready",
-        "standardRows": "pending",
+        "base": "accepted",
+        "standardRows": "7-of-9-source-rows-accepted; both runs rejected",
         "lookDirections": "pending",
         "finalValidation": "pending",
         "nativeCreation": "pending",
         "publication": "pending"
       },
       "charId": "char_002_amiya",
-      "action": "create-new"
+      "action": "create-new",
+      "acceptedRowSources": {
+        "idle": {
+          "sha256": "b6c80c13fdc59f23bf7f5083d07dfd3e0abbb04ec83e95427ef7392bdb25d420",
+          "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/idle/review.json",
+          "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/idle/VISUAL_REVIEW.md",
+          "scope": "source-stage only; final encoded QA remains"
+        },
+        "waving": {
+          "sha256": "064583a012e9c3160dd72edbb6d48cceb8cf252d1f2f6ddb9de4a53d5ee1f62b",
+          "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/waving/review.json",
+          "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/waving/VISUAL_REVIEW.md",
+          "scope": "source-stage only; final encoded QA remains"
+        },
+        "jumping": {
+          "sha256": "43afa20e22473bbe39d83afaf8698d918cda3326c8006d8dad732edea98bd49a",
+          "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/jumping/review.json",
+          "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/jumping/VISUAL_REVIEW.md",
+          "scope": "source-stage only; final encoded QA remains"
+        },
+        "failed": {
+          "sha256": "cdfacb204cf34b0bcafb35787bc3a16f581ff48124474ff3bf26978a11540df6",
+          "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/failed/review.json",
+          "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/failed/VISUAL_REVIEW.md",
+          "scope": "source-stage only; final encoded QA remains"
+        },
+        "waiting": {
+          "sha256": "3f4fb348e29770fb7da2a7ea2b83194e07b543879c5e599fe583e36e465d162d",
+          "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/waiting/review.json",
+          "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/waiting/VISUAL_REVIEW.md",
+          "scope": "source-stage only; final encoded QA remains"
+        },
+        "running": {
+          "sha256": "99e3f0eaa6d2432795c23a8520db6c769872a35e1346b9465d1d80c212e78c02",
+          "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/running/review.json",
+          "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/running/VISUAL_REVIEW.md",
+          "scope": "source-stage only; final encoded QA remains"
+        },
+        "review": {
+          "sha256": "469fec83775442a75861616323d68cae23e92ce7d0c0987046abadbae8aedf0b",
+          "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/review/review.json",
+          "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/review/VISUAL_REVIEW.md",
+          "scope": "source-stage only; final encoded QA remains"
+        }
+      },
+      "motionRepair": {
+        "state": "manual-rig-in-progress",
+        "requestedMethod": "Python limb layering and joint binding for this batch",
+        "authorized": true,
+        "scope": "All artwork jobs in this batch; Python layer/joint repair of both running directions while preserving appearance and verifying frames.",
+        "doNotRepeatQuestion": true,
+        "blockingFindings": [
+          "Right run repeats banded leg ownership despite arm alternation. Contact-guided repair changes leg marker but arm phase is wrong and last shoe clips source edge.",
+          "Left candidates have phase/asymmetry concerns; neither was promoted."
+        ],
+        "acceptedContactReference": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/references/run-right-contact-anchors.png",
+        "preserveAcceptedRows": true,
+        "authorizationDate": "2026-12-02",
+        "authorizationQuote": "允许本批使用关节绑定修正跑步"
+      }
     },
     {
       "name": "天火",
@@ -12181,5 +12258,19 @@
     "state": "ACTIVE",
     "kind": "thread-heartbeat",
     "id": "pets"
+  },
+  "progress": {
+    "defaultSourcesVerified": 326,
+    "completedArtworkJobs": 0,
+    "totalArtworkJobs": 329,
+    "nativePetsCreatedThisBatch": 0,
+    "existingSkinRenameVerified": true,
+    "canonicalBasesReady": 3
+  },
+  "manualGaitAuthorization": {
+    "authorized": true,
+    "scope": "This batch default entries and existing-character refreshQueue; directional running only. Preserve visual identity and verify complete cycles.",
+    "userQuote": "允许本批使用关节绑定修正跑步",
+    "date": "2026-12-02"
   }
 }
