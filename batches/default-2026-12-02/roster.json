@@ -6664,21 +6664,21 @@
         },
         "metadataStatus": "verified"
       },
-      "status": "repairing-gait",
+      "status": "native-and-repo-ready-site-login-pending",
       "illustration": "official-default",
-      "pet_id": null,
-      "share_url": null,
+      "pet_id": "pet_6b10e53e71248191a292f466a6c7ef16",
+      "share_url": "https://chatgpt.com/s/sharepet_6b10e5506bac8191bcf7910562ae8b61",
       "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1",
       "englishName": "Amiya",
       "id": "amiya",
       "stages": {
         "source": "verified",
         "base": "accepted",
-        "standardRows": "7-of-9-source-rows-accepted; both runs rejected",
-        "lookDirections": "pending",
-        "finalValidation": "pending",
-        "nativeCreation": "pending",
-        "publication": "pending"
+        "standardRows": "final-verified",
+        "lookDirections": "final-verified-and-blind-passed",
+        "finalValidation": "passed",
+        "nativeCreation": "created-selected-readback-verified",
+        "publication": "Library/native verified; repository files staged; site blocked by signed-out session"
       },
       "charId": "char_002_amiya",
       "action": "create-new",
@@ -6724,10 +6724,18 @@
           "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/review/review.json",
           "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/review/VISUAL_REVIEW.md",
           "scope": "source-stage only; final encoded QA remains"
+        },
+        "running-right": {
+          "sha256": "ee5e39be46ddc63f8e820ca1f7cb47b07f031fcce8cc386213dcdfedfedb9833",
+          "scope": "user-authorized Python gait source; independent source review passed"
+        },
+        "running-left": {
+          "sha256": "576b2c4a1db467584186b91b15274de5179fa80f47d076a44ffdb7eaaabf77e6",
+          "scope": "user-authorized Python gait source; independent source review passed"
         }
       },
       "motionRepair": {
-        "state": "manual-rig-in-progress",
+        "state": "source-accepted",
         "requestedMethod": "Python limb layering and joint binding for this batch",
         "authorized": true,
         "scope": "All artwork jobs in this batch; Python layer/joint repair of both running directions while preserving appearance and verifying frames.",
@@ -6739,7 +6747,27 @@
         "acceptedContactReference": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/references/run-right-contact-anchors.png",
         "preserveAcceptedRows": true,
         "authorizationDate": "2026-12-02",
-        "authorizationQuote": "允许本批使用关节绑定修正跑步"
+        "authorizationQuote": "允许本批使用关节绑定修正跑步",
+        "manual_source_sha256": {
+          "right": "ee5e39be46ddc63f8e820ca1f7cb47b07f031fcce8cc386213dcdfedfedb9833",
+          "left": "576b2c4a1db467584186b91b15274de5179fa80f47d076a44ffdb7eaaabf77e6"
+        }
+      },
+      "standard_sha256": "4ccfe3c36015a7554c5b6a8ab789fa6d3377875737f54e9e6000e05d19824a8d",
+      "final_sha256": "e079bc0e40099485e5990f9c3d476ac75c0192064d7447f08620e694bfd3a878",
+      "stored_rgba_matches": true,
+      "publication": {
+        "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1",
+        "nativeStableId": "pet_6b10e53e71248191a292f466a6c7ef16",
+        "publicShareUrl": "https://chatgpt.com/s/sharepet_6b10e5506bac8191bcf7910562ae8b61",
+        "site": {
+          "state": "awaiting-original-account-login",
+          "plannedId": "arknights-amiya",
+          "uploadPage": "https://codex-pets.net/#/upload",
+          "observed": "Sign in to upload",
+          "published": false
+        },
+        "repository": "ready-for-push"
       }
     },
     {
@@ -12261,16 +12289,28 @@
   },
   "progress": {
     "defaultSourcesVerified": 326,
-    "completedArtworkJobs": 0,
+    "completedArtworkJobs": 1,
     "totalArtworkJobs": 329,
-    "nativePetsCreatedThisBatch": 0,
+    "nativePetsCreatedThisBatch": 1,
     "existingSkinRenameVerified": true,
-    "canonicalBasesReady": 3
+    "canonicalBasesReady": 3,
+    "validatedPetVariants": 1,
+    "fullyPublishedAndCleanedJobs": 0,
+    "nativePetVariantsVerified": 1
   },
   "manualGaitAuthorization": {
     "authorized": true,
     "scope": "This batch default entries and existing-character refreshQueue; directional running only. Preserve visual identity and verify complete cycles.",
     "userQuote": "允许本批使用关节绑定修正跑步",
     "date": "2026-12-02"
+  },
+  "siteLogin": {
+    "state": "awaiting-human-authentication",
+    "browser": "Chrome",
+    "browserId": "3",
+    "tabId": "2122676609",
+    "url": "https://codex-pets.net/#/upload",
+    "requiresHumanReturnBeforeFurtherCua": true,
+    "handoffPlanned": true
   }
 }

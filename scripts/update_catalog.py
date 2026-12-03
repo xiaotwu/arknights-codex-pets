@@ -153,10 +153,10 @@ def catalog(pets, *, chinese=False):
              "", f"# {title}", "", "[English](CATALOG.md) | [简体中文](CATALOG.zh-CN.md)",
              "", intro]
     preview_labels = ({"idle": "待机", "animations": "动作", "look": "视线", "contactSheet": "总览",
-                       "runningRight": "向右奔跑", "runningLeft": "向左奔跑"}
+                       "runningRight": "向右奔跑", "runningLeft": "向左奔跑", "portrait": "高清形象"}
                       if chinese else
                       {"idle": "Idle", "animations": "Animations", "look": "Gaze", "contactSheet": "Contact sheet",
-                       "runningRight": "Run right", "runningLeft": "Run left"})
+                       "runningRight": "Run right", "runningLeft": "Run left", "portrait": "HD portrait"})
     game_order = {game: index for index, game in enumerate(GAME_TITLES)}
     ordered = sorted(pets, key=lambda pet: (
         game_order.get(pet["game"], len(game_order)), pet["game"], pet["id"]))

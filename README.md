@@ -6,6 +6,8 @@ A growing collection of fan-made *Arknights* and *Arknights: Endfield* animated 
 
 **[Browse the character catalog](CATALOG.md)** to choose a character and download its files. The catalog is generated from [pets.json](pets.json), so new characters can be added without rewriting this guide.
 
+The ongoing default-art collection and existing-character redraws are tracked in the [batch progress ledger](batches/default-2026-12-02/README.md). Only verified published assets appear in the catalog.
+
 ## Choose an import method
 
 | Environment | Method | File or package |

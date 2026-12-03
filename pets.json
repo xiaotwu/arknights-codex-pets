@@ -254,6 +254,68 @@
         "url": "https://codex-pets.net/#/pets/arknights-endfield-si"
       },
       "shareUrl": "https://chatgpt.com/s/sharepet_6ad949b3c0d08191ad1966c0765e2895"
+    },
+    {
+      "id": "amiya",
+      "displayName": "阿米娅",
+      "englishName": "Amiya",
+      "description": "穿着罗德岛黑蓝外套的阿米娅，以温和微笑与认真思考陪伴工作。",
+      "game": "Arknights",
+      "characterNotes": "docs/amiya.md",
+      "full": {
+        "file": "amiya.png",
+        "spriteVersionNumber": 2,
+        "format": "PNG",
+        "width": 1536,
+        "height": 2288,
+        "cellWidth": 192,
+        "cellHeight": 208,
+        "framesPerRow": [
+          6,
+          8,
+          8,
+          4,
+          5,
+          8,
+          6,
+          6,
+          6,
+          8,
+          8
+        ],
+        "sha256": "e079bc0e40099485e5990f9c3d476ac75c0192064d7447f08620e694bfd3a878"
+      },
+      "codexLocal": {
+        "directory": "codex/amiya",
+        "manifest": "codex/amiya/pet.json",
+        "spritesheet": "codex/amiya/spritesheet.webp",
+        "spriteVersionNumber": 1,
+        "format": "WebP lossless",
+        "width": 1536,
+        "height": 1872,
+        "framesPerRow": [
+          6,
+          8,
+          8,
+          4,
+          5,
+          8,
+          6,
+          6,
+          6
+        ],
+        "sha256": "19e10487468e6881b27855e33eab6f5b1cf0197416e986709fa32d4b253a10ba"
+      },
+      "previews": {
+        "idle": "previews/amiya-idle.gif",
+        "animations": "previews/amiya-animations.gif",
+        "look": "previews/amiya-look.gif",
+        "runningRight": "previews/amiya-running-right.gif",
+        "runningLeft": "previews/amiya-running-left.gif",
+        "contactSheet": "previews/amiya-contact-sheet.png",
+        "portrait": "amiya-portrait.png"
+      },
+      "shareUrl": "https://chatgpt.com/s/sharepet_6b10e5506bac8191bcf7910562ae8b61"
     }
   ]
 }
