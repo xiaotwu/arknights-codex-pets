@@ -6664,7 +6664,7 @@
         },
         "metadataStatus": "verified"
       },
-      "status": "native-and-repo-ready-site-login-pending",
+      "status": "published-cleanup-pending",
       "illustration": "official-default",
       "pet_id": "pet_6b10e53e71248191a292f466a6c7ef16",
       "share_url": "https://chatgpt.com/s/sharepet_6b10e5506bac8191bcf7910562ae8b61",
@@ -6678,7 +6678,7 @@
         "lookDirections": "final-verified-and-blind-passed",
         "finalValidation": "passed",
         "nativeCreation": "created-selected-readback-verified",
-        "publication": "Native/Library/GitHub verified; site needs user login"
+        "publication": "Native/Library/GitHub/site verified; final site-package cleanup pending"
       },
       "charId": "char_002_amiya",
       "action": "create-new",
@@ -6777,12 +6777,13 @@
         "nativeStableId": "pet_6b10e53e71248191a292f466a6c7ef16",
         "publicShareUrl": "https://chatgpt.com/s/sharepet_6b10e5506bac8191bcf7910562ae8b61",
         "site": {
-          "state": "awaiting-original-account-login",
-          "plannedId": "arknights-amiya",
-          "uploadPage": "https://codex-pets.net/#/upload",
-          "observed": "Sign in to upload",
-          "published": false,
-          "pendingDirectory": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/pending-site/amiya"
+          "state": "published-and-downloaded-rgba-verified",
+          "id": "arknights-amiya",
+          "url": "https://codex-pets.net/#/pets/arknights-amiya",
+          "assetVersion": "1796271664751",
+          "published": true,
+          "spritesheetSha256": "2abf7311159ce899f4b7e23d17013ffa798cce6813817d7636ba2d61362a3506",
+          "downloadedRgbaMatchesFinalPng": true
         },
         "repository": {
           "state": "pushed-and-remote-verified",
@@ -6814,7 +6815,7 @@
         "portrait": "amiya-portrait.png",
         "codexPackage": "codex/amiya"
       },
-      "postCleanupResume": "Pet is already created, active selection verified, stored pixels match, and repo files pushed. Do not recreate/regenerate because old local work is absent. For website use publication.site.pendingDirectory, then add actual verified site metadata and update catalogs. Restore archived sources only for an actual requested repair."
+      "postCleanupResume": "All publication targets verified; do not regenerate/recreate. Preserve selected Pet and use canonical repository assets."
     },
     {
       "name": "天火",
@@ -12352,13 +12353,9 @@
     "date": "2026-12-02"
   },
   "siteLogin": {
-    "state": "awaiting-human-authentication",
-    "browser": "Chrome",
-    "browserId": "3",
-    "tabId": "2122676609",
-    "url": "https://codex-pets.net/#/upload",
-    "requiresHumanReturnBeforeFurtherCua": true,
-    "handoffPlanned": true
+    "state": "user-returned-control-authenticated-and-upload-completed",
+    "taskTabClosed": true,
+    "originalUserTabsPreserved": true
   },
   "visualStyleReference": {
     "path": "amiya-portrait.png",

@@ -315,7 +315,11 @@
         "contactSheet": "previews/amiya-contact-sheet.png",
         "portrait": "amiya-portrait.png"
       },
-      "shareUrl": "https://chatgpt.com/s/sharepet_6b10e5506bac8191bcf7910562ae8b61"
+      "shareUrl": "https://chatgpt.com/s/sharepet_6b10e5506bac8191bcf7910562ae8b61",
+      "codexPets": {
+        "id": "arknights-amiya",
+        "url": "https://codex-pets.net/#/pets/arknights-amiya"
+      }
     }
   ]
 }
