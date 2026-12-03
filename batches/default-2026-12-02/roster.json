@@ -6678,7 +6678,7 @@
         "lookDirections": "final-verified-and-blind-passed",
         "finalValidation": "passed",
         "nativeCreation": "created-selected-readback-verified",
-        "publication": "Library/native verified; repository files staged; site blocked by signed-out session"
+        "publication": "Native/Library/GitHub verified; site needs user login"
       },
       "charId": "char_002_amiya",
       "action": "create-new",
@@ -6687,43 +6687,57 @@
           "sha256": "b6c80c13fdc59f23bf7f5083d07dfd3e0abbb04ec83e95427ef7392bdb25d420",
           "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/idle/review.json",
           "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/idle/VISUAL_REVIEW.md",
-          "scope": "source-stage only; final encoded QA remains"
+          "scope": "Historical source-stage receipt; final encoded atlas and native stored pixels subsequently verified.",
+          "localPathsStatus": "historical-archived-to-Library-after-final-verification",
+          "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1"
         },
         "waving": {
           "sha256": "064583a012e9c3160dd72edbb6d48cceb8cf252d1f2f6ddb9de4a53d5ee1f62b",
           "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/waving/review.json",
           "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/waving/VISUAL_REVIEW.md",
-          "scope": "source-stage only; final encoded QA remains"
+          "scope": "Historical source-stage receipt; final encoded atlas and native stored pixels subsequently verified.",
+          "localPathsStatus": "historical-archived-to-Library-after-final-verification",
+          "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1"
         },
         "jumping": {
           "sha256": "43afa20e22473bbe39d83afaf8698d918cda3326c8006d8dad732edea98bd49a",
           "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/jumping/review.json",
           "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/jumping/VISUAL_REVIEW.md",
-          "scope": "source-stage only; final encoded QA remains"
+          "scope": "Historical source-stage receipt; final encoded atlas and native stored pixels subsequently verified.",
+          "localPathsStatus": "historical-archived-to-Library-after-final-verification",
+          "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1"
         },
         "failed": {
           "sha256": "cdfacb204cf34b0bcafb35787bc3a16f581ff48124474ff3bf26978a11540df6",
           "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/failed/review.json",
           "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/failed/VISUAL_REVIEW.md",
-          "scope": "source-stage only; final encoded QA remains"
+          "scope": "Historical source-stage receipt; final encoded atlas and native stored pixels subsequently verified.",
+          "localPathsStatus": "historical-archived-to-Library-after-final-verification",
+          "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1"
         },
         "waiting": {
           "sha256": "3f4fb348e29770fb7da2a7ea2b83194e07b543879c5e599fe583e36e465d162d",
           "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/waiting/review.json",
           "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/waiting/VISUAL_REVIEW.md",
-          "scope": "source-stage only; final encoded QA remains"
+          "scope": "Historical source-stage receipt; final encoded atlas and native stored pixels subsequently verified.",
+          "localPathsStatus": "historical-archived-to-Library-after-final-verification",
+          "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1"
         },
         "running": {
           "sha256": "99e3f0eaa6d2432795c23a8520db6c769872a35e1346b9465d1d80c212e78c02",
           "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/running/review.json",
           "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/running/VISUAL_REVIEW.md",
-          "scope": "source-stage only; final encoded QA remains"
+          "scope": "Historical source-stage receipt; final encoded atlas and native stored pixels subsequently verified.",
+          "localPathsStatus": "historical-archived-to-Library-after-final-verification",
+          "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1"
         },
         "review": {
           "sha256": "469fec83775442a75861616323d68cae23e92ce7d0c0987046abadbae8aedf0b",
           "technicalReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/review/review.json",
           "visualReview": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/qa/rows/review/VISUAL_REVIEW.md",
-          "scope": "source-stage only; final encoded QA remains"
+          "scope": "Historical source-stage receipt; final encoded atlas and native stored pixels subsequently verified.",
+          "localPathsStatus": "historical-archived-to-Library-after-final-verification",
+          "libraryPageId": "page_ad8ee07709e48191910c56d3864785c1"
         },
         "running-right": {
           "sha256": "ee5e39be46ddc63f8e820ca1f7cb47b07f031fcce8cc386213dcdfedfedb9833",
@@ -6735,15 +6749,11 @@
         }
       },
       "motionRepair": {
-        "state": "source-accepted",
+        "state": "final-encoded-and-native-stored-verified",
         "requestedMethod": "Python limb layering and joint binding for this batch",
         "authorized": true,
         "scope": "All artwork jobs in this batch; Python layer/joint repair of both running directions while preserving appearance and verifying frames.",
         "doNotRepeatQuestion": true,
-        "blockingFindings": [
-          "Right run repeats banded leg ownership despite arm alternation. Contact-guided repair changes leg marker but arm phase is wrong and last shoe clips source edge.",
-          "Left candidates have phase/asymmetry concerns; neither was promoted."
-        ],
         "acceptedContactReference": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/amiya/creation/references/run-right-contact-anchors.png",
         "preserveAcceptedRows": true,
         "authorizationDate": "2026-12-02",
@@ -6751,7 +6761,13 @@
         "manual_source_sha256": {
           "right": "ee5e39be46ddc63f8e820ca1f7cb47b07f031fcce8cc386213dcdfedfedb9833",
           "left": "576b2c4a1db467584186b91b15274de5179fa80f47d076a44ffdb7eaaabf77e6"
-        }
+        },
+        "historicalRejectedSourceFindings": [
+          "Right run repeats banded leg ownership despite arm alternation. Contact-guided repair changes leg marker but arm phase is wrong and last shoe clips source edge.",
+          "Left candidates have phase/asymmetry concerns; neither was promoted."
+        ],
+        "acceptedContactReferenceStatus": "historical-local-path; archived on character Library Page",
+        "finalBlockingFindings": []
       },
       "standard_sha256": "4ccfe3c36015a7554c5b6a8ab789fa6d3377875737f54e9e6000e05d19824a8d",
       "final_sha256": "e079bc0e40099485e5990f9c3d476ac75c0192064d7447f08620e694bfd3a878",
@@ -6765,10 +6781,40 @@
           "plannedId": "arknights-amiya",
           "uploadPage": "https://codex-pets.net/#/upload",
           "observed": "Sign in to upload",
-          "published": false
+          "published": false,
+          "pendingDirectory": "/Users/xiaotwu/Documents/Codex/2026-10-15/pets-plugin-work-pets-openai-curated/work/bulk-default-20261202/pending-site/amiya"
         },
-        "repository": "ready-for-push"
-      }
+        "repository": {
+          "state": "pushed-and-remote-verified",
+          "artCommit": "2e6064cb8d76309904d22a818f827f0efbab42c7",
+          "catalog": "CATALOG.md",
+          "catalogChinese": "CATALOG.zh-CN.md"
+        }
+      },
+      "localCleanup": {
+        "state": "working-scratch-and16-generated-originals-moved-to-dedicated-Trash",
+        "trashRetained": true,
+        "logicalBytes": 185473802,
+        "allocatedBytes": 187555840,
+        "trash": "/Users/xiaotwu/.Trash/arknights-amiya-2026-12-02",
+        "permanentDisposal": false,
+        "attributableSpaceRecoveredBytes": 0,
+        "rawProof": "Source and QA archive links are on the character Library Page; old local source paths are historical.",
+        "deliveryArchive": {
+          "state": "moved-to-dedicated-Trash-after-Library-verification",
+          "logicalBytes": 1267698,
+          "allocatedBytes": 1269760,
+          "trash": "/Users/xiaotwu/.Trash/arknights-amiya-delivery-2026-12-02",
+          "permanentDisposal": false
+        },
+        "batchTotalLogicalTrashBytes": 216539535
+      },
+      "canonicalFiles": {
+        "fullPng": "amiya.png",
+        "portrait": "amiya-portrait.png",
+        "codexPackage": "codex/amiya"
+      },
+      "postCleanupResume": "Pet is already created, active selection verified, stored pixels match, and repo files pushed. Do not recreate/regenerate because old local work is absent. For website use publication.site.pendingDirectory, then add actual verified site metadata and update catalogs. Restore archived sources only for an actual requested repair."
     },
     {
       "name": "天火",
@@ -12296,7 +12342,8 @@
     "canonicalBasesReady": 3,
     "validatedPetVariants": 1,
     "fullyPublishedAndCleanedJobs": 0,
-    "nativePetVariantsVerified": 1
+    "nativePetVariantsVerified": 1,
+    "remainingArtworkJobs": 328
   },
   "manualGaitAuthorization": {
     "authorized": true,
@@ -12312,5 +12359,15 @@
     "url": "https://codex-pets.net/#/upload",
     "requiresHumanReturnBeforeFurtherCua": true,
     "handoffPlanned": true
+  },
+  "visualStyleReference": {
+    "path": "amiya-portrait.png",
+    "role": "Canonical collection style reference only, never another character identity."
+  },
+  "selectionPolicy": {
+    "initialChoice": "amiya",
+    "initialSelectedPetId": "pet_6b10e53e71248191a292f466a6c7ef16",
+    "initialSelectionCompleted": true,
+    "future": "Preserve current selection for later new/updated characters unless user changes this policy."
   }
 }

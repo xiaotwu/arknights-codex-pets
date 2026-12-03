@@ -4,7 +4,7 @@ Requested on 2026-12-02 from the Codex chat **列出明日方舟女性角色**. 
 
 `roster.json` is the resumable batch ledger. `queued` means no Pet has been completed. Source identification, character base art, animation generation, final QA, Library persistence, native creation/readback, publication and cleanup are separate stages. A character is `complete` only after a stable pet ID, exact final-atlas hash, passing receipts and actual share URL have been recorded. Never mark source-only or static artwork as a finished Pet.
 
-Existing default Pets may be reused after checking their actual art and provenance. Keep existing special-skin variants and unrelated pets. Do not use an earlier irreversible-deletion approval for this batch. Only one Pet can be active; Amiya is the intended final selection.
+Existing default Pets may be reused after checking their actual art and provenance. Keep existing special-skin variants and unrelated pets. Do not use an earlier irreversible-deletion approval for this batch. Only one Pet can be active; the initial Amiya selection has been completed. Preserve the user's current selection for later creations and updates.
 
 Use the repository's `AGENTS.md` and the live Pets create-pet skill. Preserve useful source/QA/preview evidence in ChatGPT Library; keep repository deliverables and small batch metadata here. Bound active scratch to 2 GiB overall and 384 MiB per character, with 100 GiB free space remaining. Close task-owned browser/app resources and inventory temporary files before completion cleanup. Record any blocked character or missing source honestly and continue independent entries where possible.
 
@@ -15,3 +15,7 @@ The complete `source-index.json` resolves all 326 default illustrations through 
 The user explicitly authorized **“允许本批使用关节绑定修正跑步”**. This permits Python layering and shoulder/elbow/wrist plus hip/knee/ankle binding for the two directional running loops throughout this batch, including existing-character redraws. Preserve the high-resolution appearance and physical side of accessories, inspect full motion, and retain all final QA gates. Other new visuals remain on the imagegen workflow. This authorization supersedes the earlier pending-method state for Amiya and does not apply outside this batch.
 
 `source-index.json`'s roster digest describes the audit-time roster snapshot; the queue's stage fields change as work proceeds. Validate exact names, source metadata and actual asset hashes rather than requiring a mutable progress file to keep its initial digest.
+
+Amiya's final Pet and repository assets have been verified. Her codex-pets.net upload is awaiting original-account sign-in; no website link is recorded until publication and downloaded-asset verification succeed. During a pending manual browser takeover, scheduled runs must not make CUA calls until the user explicitly finishes authentication and returns control. Continue independent non-browser work meanwhile. Current progress and archive references are maintained in `roster.json` and the [batch Library Page](https://chatgpt.com/space/page_029382ef54f08191858b0a7b0464cdd5).
+
+中文：本批为 326 个官方默认造型，加 3 项已有特殊角色重绘，共 329 项。阿米娅已完成原生创建、选中及 GitHub 发布，网站上传等待原账号登录；其余进度以 `roster.json` 为准。用户已允许本批使用关节绑定修正双向跑步。后续创建保留用户当前选择。人工浏览器接管期间，定时任务须等用户明确交还控制才能继续操作浏览器，可继续其他非浏览器阶段。完成素材已归档至 Library；Trash 中尚未永久清除的文件不能计作已回收空间。
