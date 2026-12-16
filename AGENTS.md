@@ -21,6 +21,7 @@ This repository holds the published v2 pets. Read this file, `pets.json` and the
 ## Artwork
 
 - Sheets are 1536 × 2288 lossless WebP with a transparent background. Check the decoded pixels after converting.
+- The style is chibi: about 3.5 heads tall, a dark outline and flat colours with one shadow tone. Keep the hair, clothes and accessories of the official art in full; do not simplify them.
 - Hands are empty. Outside the two running rows the body faces the viewer, and motion must look natural, not twisted.
 - Look at every changed frame at native size on black, white and grey. Fix white edges, haze and colour fringes before publishing.
 - Arms swing opposite to the legs when running. Accessories stay on the same side of the body.

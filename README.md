@@ -6,7 +6,7 @@
 
 Doctor, 83 operators are ready for desk deployment.
 
-These are fan-made *Arknights* and *Arknights: Endfield* pets for the Codex and ChatGPT desktop app. 69 of them wear a named outfit from the game. They face you while idle, run when you drag them, and turn their heads toward the cursor as you type.
+These are fan-made chibi pets from *Arknights* and *Arknights: Endfield* for the Codex and ChatGPT desktop app. 69 of them wear a named outfit from the game. They face you while idle, run when you drag them, and turn their heads toward the cursor as you type.
 
 **[Open the operator files](CATALOG.md)** for every operator's animation, outfit name and a description of what they wear, sorted by class.
 
