@@ -1,324 +1,1858 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "pets": [
     {
-      "id": "priestess",
-      "displayName": "普瑞赛斯",
-      "englishName": "Priestess",
-      "description": "安静而笃定的研究者，以温柔的目光、专注思考和耐心守候陪你工作。",
+      "id": "bagpipe",
       "game": "Arknights",
-      "characterNotes": "docs/priestess.md",
-      "full": {
-        "file": "priestess.png",
-        "spriteVersionNumber": 2,
-        "format": "PNG",
-        "width": 1536,
-        "height": 2288,
-        "cellWidth": 192,
-        "cellHeight": 208,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6,
-          8,
-          8
-        ],
-        "sha256": "15cba3767c10decc48aded2db829c9969ddb6903a547439567d644ea8713ce2b"
+      "name": {
+        "zh": "风笛",
+        "en": "Bagpipe"
       },
-      "codexLocal": {
-        "directory": "codex/priestess",
-        "manifest": "codex/priestess/pet.json",
-        "spritesheet": "codex/priestess/spritesheet.webp",
-        "spriteVersionNumber": 1,
-        "format": "WebP lossless",
-        "width": 1536,
-        "height": 1872,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6
-        ],
-        "sha256": "99982045d1d6a26297e998a6890a4196cab15a21ed9f44a35c1e0fc80dd9a874"
+      "class": "Vanguard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "皇后一号",
+        "en": "Queen, No.1",
+        "series": {
+          "zh": "啸风",
+          "en": "Whistlewind"
+        }
       },
-      "previews": {
-        "idle": "previews/priestess-idle.gif",
-        "animations": "previews/priestess-animations.gif",
-        "look": "previews/priestess-look.gif",
-        "contactSheet": "previews/priestess-contact-sheet.png"
+      "reference": "https://prts.wiki/w/%E9%A3%8E%E7%AC%9B",
+      "wears": {
+        "zh": "黑白紫金配色的赛车风短装、小帽与紫色长靴",
+        "en": "racing-style crop outfit in black, white, purple and gold, small cap, purple thigh boots"
+      }
+    },
+    {
+      "id": "saileach",
+      "game": "Arknights",
+      "name": {
+        "zh": "琴柳",
+        "en": "Saileach"
       },
-      "shareUrl": "https://chatgpt.com/s/sharepet_6ad1706508f88191bf295be53b0ad12e",
-      "codexPets": {
-        "id": "arknights-priestess",
-        "url": "https://codex-pets.net/#/pets/arknights-priestess"
+      "class": "Vanguard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "夏卉 FA317",
+        "en": "Summer Flowers FA317",
+        "series": {
+          "zh": "珊瑚海岸/XI",
+          "en": "Coral Coast/XI"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%90%B4%E6%9F%B3",
+      "wears": {
+        "zh": "白色荷叶绑带上衣、酒红裙装与红花发箍",
+        "en": "white ruffled strap top, wine-red skirt, red-flower headband"
+      }
+    },
+    {
+      "id": "flametail",
+      "game": "Arknights",
+      "name": {
+        "zh": "焰尾",
+        "en": "Flametail"
+      },
+      "class": "Vanguard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "小健将",
+        "en": "Sport For All",
+        "series": {
+          "zh": "成就之星/II",
+          "en": "Achievement Star/II"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%84%B0%E5%B0%BE",
+      "wears": {
+        "zh": "护目镜、黄围巾、橙色短上衣与浅灰短裤",
+        "en": "goggles, yellow scarf, orange crop top, light grey shorts"
+      }
+    },
+    {
+      "id": "ines",
+      "game": "Arknights",
+      "name": {
+        "zh": "伊内丝",
+        "en": "Ines"
+      },
+      "class": "Vanguard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "燃烧天穹下",
+        "en": "Under the Flaming Dome",
+        "series": {
+          "zh": "斗争血脉/VIII",
+          "en": "Bloodline of Combat/VIII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E4%BC%8A%E5%86%85%E4%B8%9D",
+      "wears": {
+        "zh": "银色铠甲、红边黑裙与披风",
+        "en": "silver armour, red-edged black skirt, cape"
+      }
+    },
+    {
+      "id": "muelsyse",
+      "game": "Arknights",
+      "name": {
+        "zh": "缪尔赛思",
+        "en": "Muelsyse"
+      },
+      "class": "Vanguard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "新枝",
+        "en": "Young Branch",
+        "series": {
+          "zh": "斗争血脉/VIII",
+          "en": "Bloodline of Combat/VIII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%BC%AA%E5%B0%94%E8%B5%9B%E6%80%9D",
+      "wears": {
+        "zh": "银白折叠长裙、青绿金色饰带与枝冠，赤足",
+        "en": "silver-white pleated gown, teal and gold sashes, branch crown, barefoot"
+      }
+    },
+    {
+      "id": "vulpisfoglia",
+      "game": "Arknights",
+      "name": {
+        "zh": "忍冬",
+        "en": "Vulpisfoglia"
+      },
+      "class": "Vanguard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "失焦",
+        "en": null,
+        "series": {
+          "zh": "时代/LV",
+          "en": "Epoque/LV"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%BF%8D%E5%86%AC",
+      "wears": {
+        "zh": "浅紫缎裙、深青花袍与紫花饰",
+        "en": "lilac satin dress, dark floral robe, purple flower"
+      }
+    },
+    {
+      "id": "surtr",
+      "game": "Arknights",
+      "name": {
+        "zh": "史尔特尔",
+        "en": "Surtr"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "超然序曲",
+        "en": null,
+        "series": {
+          "zh": "音律联觉/VII",
+          "en": "Ambience Synesthesia/VII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%8F%B2%E5%B0%94%E7%89%B9%E5%B0%94",
+      "wears": {
+        "zh": "白金层叠礼裙、橙金渐变裙摆与金色花饰",
+        "en": "layered white-gold gown, orange gradient hem, golden flowers"
+      }
+    },
+    {
+      "id": "irene",
+      "game": "Arknights",
+      "name": {
+        "zh": "艾丽妮",
+        "en": "Irene"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "飞羽",
+        "en": "Voyage of Feathers",
+        "series": {
+          "zh": "音律联觉/III",
+          "en": "Ambience Synesthesia/III"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%89%BE%E4%B8%BD%E5%A6%AE",
+      "wears": {
+        "zh": "黑白灰荷叶裙、浅色头纱与洋红蝴蝶结飘带",
+        "en": "monochrome ruffled dress, pale veil, magenta bow and ribbons"
+      }
+    },
+    {
+      "id": "gavial-the-invincible",
+      "game": "Arknights",
+      "name": {
+        "zh": "百炼嘉维尔",
+        "en": "Gavial the Invincible"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "悠然假日 HD26",
+        "en": "Holiday HD26",
+        "series": {
+          "zh": "珊瑚海岸/XII",
+          "en": "Coral Coast/XII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%99%BE%E7%82%BC%E5%98%89%E7%BB%B4%E5%B0%94",
+      "wears": {
+        "zh": "白色海盗式帽、蓝色镜片、深蓝泳装上衣、灰短裤与蓝白外套",
+        "en": "white pirate-style hat, blue goggles, navy bikini top, grey shorts, blue and white jacket"
+      }
+    },
+    {
+      "id": "qiubai",
+      "game": "Arknights",
+      "name": {
+        "zh": "仇白",
+        "en": "Qiubai"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "霜林醉",
+        "en": "Wine-flushed is Woods of Rime",
+        "series": {
+          "zh": "国家地理",
+          "en": "Chinese National Geography"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E4%BB%87%E7%99%BD",
+      "wears": {
+        "zh": "金色镂空斗笠、白衣、浅棕外套、黑靴与红肩带",
+        "en": "gold openwork hat, white tunic, light brown coat, black boots, red shoulder strap"
+      }
+    },
+    {
+      "id": "viviana",
+      "game": "Arknights",
+      "name": {
+        "zh": "薇薇安娜",
+        "en": "Viviana"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "还愿礼",
+        "en": null,
+        "series": {
+          "zh": "时代/LIX",
+          "en": "Epoque/LIX"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%96%87%E8%96%87%E5%AE%89%E5%A8%9C",
+      "wears": {
+        "zh": "白金长裙、白蝴蝶结与花饰，腰间饰淡紫宝石",
+        "en": "white-gold gown, white bow and flowers, lilac gems at the waist"
+      }
+    },
+    {
+      "id": "degenbrecher",
+      "game": "Arknights",
+      "name": {
+        "zh": "锏",
+        "en": "Degenbrecher"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "暗月的影子",
+        "en": "The Shadow of the Dark Moon",
+        "series": {
+          "zh": "巫异盛宴/V",
+          "en": "Witch Feast/V"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%94%8F",
+      "wears": {
+        "zh": "黑色巫师帽、黑金服装与蓝紫披风",
+        "en": "black witch hat, black and gold outfit, blue-violet cape"
+      }
+    },
+    {
+      "id": "pepe",
+      "game": "Arknights",
+      "name": {
+        "zh": "佩佩",
+        "en": "Pepe"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "星移",
+        "en": null,
+        "series": {
+          "zh": "错位巡礼/II",
+          "en": "Misaligned Sightseer/II"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E4%BD%A9%E4%BD%A9",
+      "wears": {
+        "zh": "金带蓝花头饰、白金外袍与深紫短裙",
+        "en": "gold headband with blue flower, white-gold coat, deep purple short dress"
+      }
+    },
+    {
+      "id": "vina-victoria",
+      "game": "Arknights",
+      "name": {
+        "zh": "维娜·维多利亚",
+        "en": "Vina Victoria"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "光耀之途",
+        "en": null,
+        "series": {
+          "zh": "时代/XLIX",
+          "en": "Epoque/XLIX"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%BB%B4%E5%A8%9C%C2%B7%E7%BB%B4%E5%A4%9A%E5%88%A9%E4%BA%9A",
+      "wears": {
+        "zh": "小金冠、象牙白长裙与红衬黑披风",
+        "en": "small gold crown, ivory gown, red-lined black cape"
+      }
+    },
+    {
+      "id": "entelechia",
+      "game": "Arknights",
+      "name": {
+        "zh": "隐德来希",
+        "en": "Entelechia"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "耀目之蓝",
+        "en": null,
+        "series": {
+          "zh": "寒武纪/V",
+          "en": "Cambrian/V"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%9A%90%E5%BE%B7%E6%9D%A5%E5%B8%8C",
+      "wears": {
+        "zh": "蓝带黑帽、钴蓝外套与双镜相机",
+        "en": "dark cap with blue ribbon, cobalt jacket, twin-lens camera"
+      }
+    },
+    {
+      "id": "leizi-the-thunderbringer",
+      "game": "Arknights",
+      "name": {
+        "zh": "司霆惊蛰",
+        "en": "Leizi the Thunderbringer"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "skin",
+        "zh": "血翼蔷薇",
+        "en": null,
+        "series": {
+          "zh": "成就之星/VIII",
+          "en": "Achievement Star/VIII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%8F%B8%E9%9C%86%E6%83%8A%E8%9B%B0",
+      "wears": {
+        "zh": "酒红黑裙装、金色单肩甲、玫瑰头饰与深色长靴",
+        "en": "wine-red and black dress, single gold pauldron, rose headpiece, dark tall boots"
+      }
+    },
+    {
+      "id": "togawa-sakiko",
+      "game": "Arknights",
+      "name": {
+        "zh": "丰川祥子",
+        "en": "Togawa Sakiko"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "elite2",
+        "zh": "精英二服装",
+        "en": "Elite 2 outfit"
+      },
+      "reference": "https://prts.wiki/w/%E4%B8%B0%E5%B7%9D%E7%A5%A5%E5%AD%90",
+      "wears": {
+        "zh": "黑色小头饰、红黑束腰上衣与灰白层叠裙",
+        "en": "small black hairpieces, red and black corset top, layered grey-white skirt"
+      }
+    },
+    {
+      "id": "chen-the-dawnstreak",
+      "game": "Arknights",
+      "name": {
+        "zh": "赤刃明霄陈",
+        "en": "Ch'en the Dawnstreak"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "base",
+        "zh": "初始服装",
+        "en": "Default outfit"
+      },
+      "reference": "https://prts.wiki/w/%E8%B5%A4%E5%88%83%E6%98%8E%E9%9C%84%E9%99%88",
+      "wears": {
+        "zh": "灰黑护甲、红衬开叉长衣与黑靴",
+        "en": "charcoal armour, split coat with red lining, black boots"
+      }
+    },
+    {
+      "id": "zima-the-raging-tide",
+      "game": "Arknights",
+      "name": {
+        "zh": "怒潮凛冬",
+        "en": "Zima the Raging Tide"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "elite2",
+        "zh": "精英二服装",
+        "en": "Elite 2 outfit"
+      },
+      "reference": "https://prts.wiki/w/%E6%80%92%E6%BD%AE%E5%87%9B%E5%86%AC",
+      "wears": {
+        "zh": "深蓝红边帽、棕色毛绒外套、百褶裙与酒红长袜",
+        "en": "navy cap with red trim, brown fur-trimmed jacket, pleated skirt, wine-red stockings"
+      }
+    },
+    {
+      "id": "clementia",
+      "game": "Arknights",
+      "name": {
+        "zh": "克莱门莎",
+        "en": "Clementia"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "elite2",
+        "zh": "精英二服装",
+        "en": "Elite 2 outfit"
+      },
+      "reference": "https://prts.wiki/w/%E5%85%8B%E8%8E%B1%E9%97%A8%E8%8E%8E",
+      "wears": {
+        "zh": "黑白金长裙与蓝色腰间缎带",
+        "en": "black, white and gold gown with a blue waist sash"
+      }
+    },
+    {
+      "id": "talulah",
+      "game": "Arknights",
+      "name": {
+        "zh": "塔露拉",
+        "en": "Talulah"
+      },
+      "class": "Guard",
+      "outfit": {
+        "kind": "base",
+        "zh": "初始服装",
+        "en": "Default outfit"
+      },
+      "reference": "https://prts.wiki/w/%E5%A1%94%E9%9C%B2%E6%8B%89",
+      "wears": {
+        "zh": "黑红长外套、白褶内裙与黑靴",
+        "en": "long black and red coat, white pleated underskirt, black boots"
+      }
+    },
+    {
+      "id": "nian",
+      "game": "Arknights",
+      "name": {
+        "zh": "年",
+        "en": "Nian"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "skin",
+        "zh": "霹雳导演",
+        "en": "Thunderbolt Director",
+        "series": {
+          "zh": "中国电影资料馆",
+          "en": "China Film Archive"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%B9%B4",
+      "wears": {
+        "zh": "红镜片墨镜、黑白金不对称衣裤与红手套",
+        "en": "red-lens sunglasses, asymmetric black, white and gold outfit, red gloves"
+      }
+    },
+    {
+      "id": "eunectes",
+      "game": "Arknights",
+      "name": {
+        "zh": "森蚺",
+        "en": "Eunectes"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "skin",
+        "zh": "熔锻铸匠",
+        "en": "Forgemaster",
+        "series": {
+          "zh": "斗争血脉/III",
+          "en": "Bloodline of Combat/III"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%A3%AE%E8%9A%BA",
+      "wears": {
+        "zh": "白灰短上衣、工装裤与工具腰包",
+        "en": "white-grey crop top, work trousers, tool belt"
+      }
+    },
+    {
+      "id": "blemishine",
+      "game": "Arknights",
+      "name": {
+        "zh": "瑕光",
+        "en": "Blemishine"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "skin",
+        "zh": "善良坚强之心",
+        "en": null,
+        "series": {
+          "zh": "小马宝莉",
+          "en": "My Little Pony"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%91%95%E5%85%89",
+      "wears": {
+        "zh": "白粉金三色层褶裙",
+        "en": "layered ruffle dress in white, pink and gold"
+      }
+    },
+    {
+      "id": "mudrock",
+      "game": "Arknights",
+      "name": {
+        "zh": "泥岩",
+        "en": "Mudrock"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "skin",
+        "zh": "静谧午夜 DN06",
+        "en": "Silent Night DN06",
+        "series": {
+          "zh": "珊瑚海岸/VI",
+          "en": "Coral Coast/VI"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%B3%A5%E5%B2%A9",
+      "wears": {
+        "zh": "绿色裹胸、白蝴蝶结、层叠绿裙与腿带，赤足",
+        "en": "green bandeau with white bow, layered green skirt, leg straps, barefoot"
+      }
+    },
+    {
+      "id": "horn",
+      "game": "Arknights",
+      "name": {
+        "zh": "号角",
+        "en": "Horn"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "skin",
+        "zh": "化花",
+        "en": "To Effloresce Whitely",
+        "series": {
+          "zh": "时代/XXIV",
+          "en": "Epoque/XXIV"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%8F%B7%E8%A7%92",
+      "wears": {
+        "zh": "花饰深色发带、象牙色层叠长裙与绑带凉鞋",
+        "en": "dark flowered hairband, layered ivory dress, laced sandals"
+      }
+    },
+    {
+      "id": "penance",
+      "game": "Arknights",
+      "name": {
+        "zh": "斥罪",
+        "en": "Penance"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "skin",
+        "zh": "记叙",
+        "en": "Scribing",
+        "series": {
+          "zh": "时代/XXXIII",
+          "en": "Epoque/XXXIII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%96%A5%E7%BD%AA",
+      "wears": {
+        "zh": "象牙色刺绣短裙、黑披肩、浅色长裙摆与花纹长袜",
+        "en": "ivory embroidered mini dress, black capelet, pale train, patterned stockings"
+      }
+    },
+    {
+      "id": "jessica-the-liberated",
+      "game": "Arknights",
+      "name": {
+        "zh": "涤火杰西卡",
+        "en": "Jessica the Liberated"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "skin",
+        "zh": "《上任达维镇》",
+        "en": "Ride to Davistown",
+        "series": {
+          "zh": "中国电影资料馆",
+          "en": "China Film Archive"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%B6%A4%E7%81%AB%E6%9D%B0%E8%A5%BF%E5%8D%A1",
+      "wears": {
+        "zh": "米白宽檐帽、红圆镜、蓝衣、米白长外套与黑长靴",
+        "en": "off-white brimmed hat, round red glasses, blue shirt, off-white long coat, tall black boots"
+      }
+    },
+    {
+      "id": "shu",
+      "game": "Arknights",
+      "name": {
+        "zh": "黍",
+        "en": "Shu"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "skin",
+        "zh": "源远流长",
+        "en": null,
+        "series": {
+          "zh": "国家图书馆",
+          "en": "National Library of China"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%BB%8D",
+      "wears": {
+        "zh": "圆框眼镜、白灰蓝边外套、黑色衣裤与蓝色腿饰",
+        "en": "round glasses, white-grey jacket with blue trim, black top and trousers, blue leg piece"
+      }
+    },
+    {
+      "id": "hoshiguma-the-breacher",
+      "game": "Arknights",
+      "name": {
+        "zh": "斩业星熊",
+        "en": "Hoshiguma the Breacher"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "base",
+        "zh": "初始服装",
+        "en": "Default outfit"
+      },
+      "reference": "https://prts.wiki/w/%E6%96%A9%E4%B8%9A%E6%98%9F%E7%86%8A",
+      "wears": {
+        "zh": "黑红短甲长外套、白蓝袴裙与红色长靴",
+        "en": "long black and red armoured coat, white-blue hakama skirt, tall red boots"
+      }
+    },
+    {
+      "id": "thumpy",
+      "game": "Arknights",
+      "name": {
+        "zh": "珊比",
+        "en": "Thumpy"
+      },
+      "class": "Defender",
+      "outfit": {
+        "kind": "elite2",
+        "zh": "精英二服装",
+        "en": "Elite 2 outfit"
+      },
+      "reference": "https://prts.wiki/w/%E7%8F%8A%E6%AF%94",
+      "wears": {
+        "zh": "白黑短外套、格纹短裙、白色长袜与橙色挂包",
+        "en": "white and black short jacket, checked mini skirt, white stockings, orange pouch"
+      }
+    },
+    {
+      "id": "schwarz",
+      "game": "Arknights",
+      "name": {
+        "zh": "黑",
+        "en": "Schwarz"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "天际线",
+        "en": "Skyline",
+        "series": {
+          "zh": "雷神推进者",
+          "en": "Raythean Striker"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%BB%91",
+      "wears": {
+        "zh": "黑色贝雷帽、耳麦、深灰战术外套与浅灰短裤",
+        "en": "black beret, headset, dark grey tactical jacket, light grey shorts"
+      }
+    },
+    {
+      "id": "rosa",
+      "game": "Arknights",
+      "name": {
+        "zh": "早露",
+        "en": "Rosa"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "常伴我身",
+        "en": null,
+        "series": {
+          "zh": "轻松小熊",
+          "en": "Rilakkuma"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%97%A9%E9%9C%B2",
+      "wears": {
+        "zh": "青白小礼帽、蕾丝制服裙、熊徽章与金扣长靴",
+        "en": "small teal and white top hat, lace uniform dress, bear badge, gold-buckled boots"
+      }
+    },
+    {
+      "id": "rosmontis",
+      "game": "Arknights",
+      "name": {
+        "zh": "迷迭香",
+        "en": "Rosmontis"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "轻盈一梦",
+        "en": null,
+        "series": {
+          "zh": "忒斯特收藏/XVIII",
+          "en": "Test Collection/XVIII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%BF%B7%E8%BF%AD%E9%A6%99",
+      "wears": {
+        "zh": "蓝金宝冠、蓝白蕾丝蓬裙与长蝴蝶结",
+        "en": "blue-gold crown, blue and white lace dress, long bows"
+      }
+    },
+    {
+      "id": "archetto",
+      "game": "Arknights",
+      "name": {
+        "zh": "空弦",
+        "en": "Archetto"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "至虔者荣光",
+        "en": "Glory of the Devout",
+        "series": {
+          "zh": "忒斯特收藏/XV",
+          "en": "Test Collection/XV"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%A9%BA%E5%BC%A6",
+      "wears": {
+        "zh": "黑色兜帽、银白额饰、红色披肩外套与黑色长裙",
+        "en": "black hood, silver-white forehead piece, red caped coat, long black dress"
+      }
+    },
+    {
+      "id": "ash",
+      "game": "Arknights",
+      "name": {
+        "zh": "灰烬",
+        "en": "Ash"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "游侠",
+        "en": "Ranger",
+        "series": {
+          "zh": "彩虹六号：围攻",
+          "en": "Rainbow Six Siege"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%81%B0%E7%83%AC",
+      "wears": {
+        "zh": "黑色军帽、橄榄制服披肩、黑红长披风与棕靴",
+        "en": "black military cap, olive uniform capelet, long black and red cape, brown boots"
+      }
+    },
+    {
+      "id": "fartooth",
+      "game": "Arknights",
+      "name": {
+        "zh": "远牙",
+        "en": "Fartooth"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "捉风",
+        "en": "Hear the Wind Sing",
+        "series": {
+          "zh": "0011/飙系列/V",
+          "en": "0011/Tempest/V"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%BF%9C%E7%89%99",
+      "wears": {
+        "zh": "白青柠飞行帽、橄榄色上衣、青绿宽松外套与银白拼片裙",
+        "en": "white and lime flight cap, olive top, loose teal jacket, silver-white panelled skirt"
+      }
+    },
+    {
+      "id": "fiammetta",
+      "game": "Arknights",
+      "name": {
+        "zh": "菲亚梅塔",
+        "en": "Fiammetta"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "至圣誓言",
+        "en": "Divine Oath",
+        "series": {
+          "zh": "巫异盛宴/IV",
+          "en": "Witch Feast/IV"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%8F%B2%E4%BA%9A%E6%A2%85%E5%A1%94",
+      "wears": {
+        "zh": "银饰羽冠、象牙白胸甲、黑银护甲与红白长斗篷",
+        "en": "silver feathered headpiece, ivory breastplate, black and silver armour, long red and white cloak"
+      }
+    },
+    {
+      "id": "pozemka",
+      "game": "Arknights",
+      "name": {
+        "zh": "鸿雪",
+        "en": "Pozëmka"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "行梦侧畔",
+        "en": null,
+        "series": {
+          "zh": "0011/韵系列/VII",
+          "en": "0011/Rhyme/VII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%B8%BF%E9%9B%AA",
+      "wears": {
+        "zh": "蓝金刺绣长裙、白色宽袖外袍与花饰足链",
+        "en": "blue gown with gold embroidery, white wide-sleeved robe, flowered anklets"
+      }
+    },
+    {
+      "id": "typhon",
+      "game": "Arknights",
+      "name": {
+        "zh": "提丰",
+        "en": "Typhon"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "温差 RT.RX07",
+        "en": "Temperature Difference RT.RX07",
+        "series": {
+          "zh": "珊瑚海岸/XVII",
+          "en": "Coral Coast/XVII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%8F%90%E4%B8%B0",
+      "wears": {
+        "zh": "黑色荷叶上衣、灰紫短裙、青色饰带与厚底凉鞋",
+        "en": "black ruffled top, grey-purple mini skirt, teal ribbons, platform sandals"
+      }
+    },
+    {
+      "id": "ray",
+      "game": "Arknights",
+      "name": {
+        "zh": "莱伊",
+        "en": "Ray"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "夏卉 FA098",
+        "en": null,
+        "series": {
+          "zh": "珊瑚海岸/XXII",
+          "en": "Coral Coast/XXII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%8E%B1%E4%BC%8A",
+      "wears": {
+        "zh": "粉色墨镜、白深蓝泳装、白色荷叶外衫与花饰凉鞋",
+        "en": "pink sunglasses, white and navy swimsuit, white ruffled cover-up, flowered sandals"
+      }
+    },
+    {
+      "id": "wisadel",
+      "game": "Arknights",
+      "name": {
+        "zh": "维什戴尔",
+        "en": "Wiš'adel"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "超新星",
+        "en": "Supernova",
+        "series": {
+          "zh": "忒斯特收藏/XV",
+          "en": "Test Collection/XV"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%BB%B4%E4%BB%80%E6%88%B4%E5%B0%94",
+      "wears": {
+        "zh": "黑色上衣、深蓝黑白破边长衣、破纹丝袜与高靴",
+        "en": "black top, ragged navy, black and white long coat, torn tights, tall boots"
+      }
+    },
+    {
+      "id": "lemuen",
+      "game": "Arknights",
+      "name": {
+        "zh": "蕾缪安",
+        "en": "Lemuen"
+      },
+      "class": "Sniper",
+      "outfit": {
+        "kind": "skin",
+        "zh": "暮星安魂曲",
+        "en": null,
+        "series": {
+          "zh": "音律联觉/VIII",
+          "en": "Ambience Synesthesia/VIII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%95%BE%E7%BC%AA%E5%AE%89",
+      "wears": {
+        "zh": "白金头纱长裙、金色鸟喙面饰与星形项链",
+        "en": "white-gold veiled gown, golden bird-beak mask, star pendant"
+      }
+    },
+    {
+      "id": "ifrit",
+      "game": "Arknights",
+      "name": {
+        "zh": "伊芙利特",
+        "en": "Ifrit"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "轻松旅途",
+        "en": null,
+        "series": {
+          "zh": "轻松小熊",
+          "en": "Rilakkuma"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E4%BC%8A%E8%8A%99%E5%88%A9%E7%89%B9",
+      "wears": {
+        "zh": "棕色旅行帽、流苏外套、黄色披布、蓝灰短裤与橙色长袜",
+        "en": "brown travel cap, fringed jacket, yellow shawl, blue-grey shorts, orange tights"
+      }
+    },
+    {
+      "id": "mostima",
+      "game": "Arknights",
+      "name": {
+        "zh": "莫斯提马",
+        "en": "Mostima"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "幻语乐痕",
+        "en": "Ethereal Harmony",
+        "series": {
+          "zh": "音律联觉/VI",
+          "en": "Ambience Synesthesia/VI"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%8E%AB%E6%96%AF%E6%8F%90%E9%A9%AC",
+      "wears": {
+        "zh": "黑蓝礼服、金束腰、银灰长摆与黑色高靴",
+        "en": "black and blue gown, gold corset, silver-grey train, tall black boots"
+      }
+    },
+    {
+      "id": "ceobe",
+      "game": "Arknights",
+      "name": {
+        "zh": "刻俄柏",
+        "en": "Ceobe"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "无拘无束",
+        "en": "Unfettered",
+        "series": {
+          "zh": "0011/飙系列/II",
+          "en": "0011/Tempest/II"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%88%BB%E4%BF%84%E6%9F%8F",
+      "wears": {
+        "zh": "白软帽、黑围巾、战术外套、灰黑短裙与系带靴",
+        "en": "white bucket hat, black scarf, tactical jacket, dark short skirt, laced boots"
+      }
+    },
+    {
+      "id": "dusk",
+      "game": "Arknights",
+      "name": {
+        "zh": "夕",
+        "en": "Dusk"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "青玉砚",
+        "en": null,
+        "series": {
+          "zh": "0011制造/XII",
+          "en": "0011/XII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%A4%95",
+      "wears": {
+        "zh": "白青玉色层叠汉服、红绳花结与玉璧",
+        "en": "layered white and jade hanfu, red knotted cords, jade pendant"
+      }
+    },
+    {
+      "id": "carnelian",
+      "game": "Arknights",
+      "name": {
+        "zh": "卡涅利安",
+        "en": "Carnelian"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "灿阳朝露 SD08",
+        "en": "Shimmering Dew SD08",
+        "series": {
+          "zh": "珊瑚海岸/VIII",
+          "en": "Coral Coast/VIII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%8D%A1%E6%B6%85%E5%88%A9%E5%AE%89",
+      "wears": {
+        "zh": "黑色泳装、蓝白披袍与绑带凉鞋",
+        "en": "black swimsuit, blue and white robe, strapped sandals"
+      }
+    },
+    {
+      "id": "goldenglow",
+      "game": "Arknights",
+      "name": {
+        "zh": "澄闪",
+        "en": "Goldenglow"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "花房茶话会",
+        "en": "Party In The Garden",
+        "series": {
+          "zh": "三丽鸥家族",
+          "en": "Sanrio Characters"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%BE%84%E9%97%AA",
+      "wears": {
+        "zh": "红色大蝴蝶结与红白女仆裙",
+        "en": "large red bow, red and white maid dress"
+      }
+    },
+    {
+      "id": "lin",
+      "game": "Arknights",
+      "name": {
+        "zh": "林",
+        "en": "Lin"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "求知的魔法",
+        "en": null,
+        "series": {
+          "zh": "小马宝莉",
+          "en": "My Little Pony"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%9E%97",
+      "wears": {
+        "zh": "眼镜、紫色针织外套、格裙与星月饰品",
+        "en": "glasses, purple knit jacket, checked skirt, star and moon charms"
+      }
+    },
+    {
+      "id": "hoolheyak",
+      "game": "Arknights",
+      "name": {
+        "zh": "霍尔海雅",
+        "en": "Ho'olheyak"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "历世流风",
+        "en": "Carriage of the Winds of Time",
+        "series": {
+          "zh": "音律联觉/IV",
+          "en": "Ambience Synesthesia/IV"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%9C%8D%E5%B0%94%E6%B5%B7%E9%9B%85",
+      "wears": {
+        "zh": "黑青头饰、棕金短裙与金纹长袍",
+        "en": "black and teal headpiece, brown-gold mini dress, gold-patterned robe"
+      }
+    },
+    {
+      "id": "nymph",
+      "game": "Arknights",
+      "name": {
+        "zh": "妮芙",
+        "en": "Nymph"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "繁花梦幻谈",
+        "en": null,
+        "series": {
+          "zh": "音律联觉/VII",
+          "en": "Ambience Synesthesia/VII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%A6%AE%E8%8A%99",
+      "wears": {
+        "zh": "心形头饰与奶金色蓬裙",
+        "en": "heart-shaped headpiece, cream-gold puffed dress"
+      }
+    },
+    {
+      "id": "marcille",
+      "game": "Arknights",
+      "name": {
+        "zh": "玛露西尔",
+        "en": "Marcille"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "elite2",
+        "zh": "精英二服装",
+        "en": "Elite 2 outfit"
+      },
+      "reference": "https://prts.wiki/w/%E7%8E%9B%E9%9C%B2%E8%A5%BF%E5%B0%94",
+      "wears": {
+        "zh": "青蓝色长裙、红色发带与腰间小包",
+        "en": "long blue-green dress, red hairband, small waist pouch"
+      }
+    },
+    {
+      "id": "lappland-the-decadenza",
+      "game": "Arknights",
+      "name": {
+        "zh": "荒芜拉普兰德",
+        "en": "Lappland the Decadenza"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "无序的谦卑",
+        "en": null,
+        "series": {
+          "zh": "忒斯特收藏/XVII",
+          "en": "Test Collection/XVII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%8D%92%E8%8A%9C%E6%8B%89%E6%99%AE%E5%85%B0%E5%BE%B7",
+      "wears": {
+        "zh": "墨镜、黑色毛领长外套与灰白内搭",
+        "en": "sunglasses, long black fur-collared coat, grey-white inner layers"
+      }
+    },
+    {
+      "id": "blaze-the-igniting-spark",
+      "game": "Arknights",
+      "name": {
+        "zh": "烛煌",
+        "en": "Blaze the Igniting Spark"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "夜行烛火",
+        "en": null,
+        "series": {
+          "zh": "国家图书馆",
+          "en": "National Library of China"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%83%9B%E7%85%8C",
+      "wears": {
+        "zh": "紫白外袍、银饰与花饰",
+        "en": "purple and white robe, silver ornaments, flowers"
+      }
+    },
+    {
+      "id": "necrass",
+      "game": "Arknights",
+      "name": {
+        "zh": "死芒",
+        "en": "Necrass"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "夏卉 FA161",
+        "en": null,
+        "series": {
+          "zh": "珊瑚海岸/XX",
+          "en": "Coral Coast/XX"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%AD%BB%E8%8A%92",
+      "wears": {
+        "zh": "白菱纹紧身衣与黑紫大衣",
+        "en": "white diamond-patterned bodysuit, black and purple overcoat"
+      }
+    },
+    {
+      "id": "mantra",
+      "game": "Arknights",
+      "name": {
+        "zh": "真言",
+        "en": "Mantra"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "万籁俱寂",
+        "en": null,
+        "series": {
+          "zh": "错位巡礼/IV",
+          "en": "Misaligned Sightseer/IV"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%9C%9F%E8%A8%80",
+      "wears": {
+        "zh": "宝蓝毛披肩与白金纹宽裤",
+        "en": "royal-blue fur stole, wide trousers with white-gold pattern"
+      }
+    },
+    {
+      "id": "pramanix-the-prerita",
+      "game": "Arknights",
+      "name": {
+        "zh": "圣聆初雪",
+        "en": "Pramanix the Prerita"
+      },
+      "class": "Caster",
+      "outfit": {
+        "kind": "skin",
+        "zh": "曙光祝颂",
+        "en": null,
+        "series": {
+          "zh": "音律联觉/IX",
+          "en": "Ambience Synesthesia/IX"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%9C%A3%E8%81%86%E5%88%9D%E9%9B%AA",
+      "wears": {
+        "zh": "金翼头饰、白金蓝层裙与披袍",
+        "en": "golden winged headpiece, layered white, gold and blue dress, robe"
+      }
+    },
+    {
+      "id": "nightingale",
+      "game": "Arknights",
+      "name": {
+        "zh": "夜莺",
+        "en": "Nightingale"
+      },
+      "class": "Medic",
+      "outfit": {
+        "kind": "skin",
+        "zh": "流辉",
+        "en": "Iakhu of Flows",
+        "series": {
+          "zh": "错位巡礼/I",
+          "en": "Misaligned Sightseer/I"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%A4%9C%E8%8E%BA",
+      "wears": {
+        "zh": "白蓝金几何纹饰衣与金带凉鞋",
+        "en": "white, blue and gold geometric dress, gold-strapped sandals"
+      }
+    },
+    {
+      "id": "kaltsit",
+      "game": "Arknights",
+      "name": {
+        "zh": "凯尔希",
+        "en": "Kal'tsit"
+      },
+      "class": "Medic",
+      "outfit": {
+        "kind": "skin",
+        "zh": "时遗",
+        "en": "The Remains of Time",
+        "series": {
+          "zh": "忒斯特收藏/XVI",
+          "en": "Test Collection/XVI"
+        },
+        "variant": "special"
+      },
+      "reference": "https://prts.wiki/w/%E5%87%AF%E5%B0%94%E5%B8%8C",
+      "wears": {
+        "zh": "黑白女仆装与荷叶边围裙",
+        "en": "black and white maid dress with a frilled apron"
+      }
+    },
+    {
+      "id": "reed-the-flame-shadow",
+      "game": "Arknights",
+      "name": {
+        "zh": "焰影苇草",
+        "en": "Reed The Flame Shadow"
+      },
+      "class": "Medic",
+      "outfit": {
+        "kind": "skin",
+        "zh": "夏卉 FA075",
+        "en": "Summer Flowers FA075",
+        "series": {
+          "zh": "珊瑚海岸/XVII",
+          "en": "Coral Coast/XVII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%84%B0%E5%BD%B1%E8%8B%87%E8%8D%89",
+      "wears": {
+        "zh": "灰白短外套、黑色绑带泳装、蓝颈结与蓝色大蝴蝶结腿饰",
+        "en": "grey-white cropped jacket, black strappy swimsuit, blue neck bow, large blue bow on the thigh"
+      }
+    },
+    {
+      "id": "angelina",
+      "game": "Arknights",
+      "name": {
+        "zh": "安洁莉娜",
+        "en": "Angelina"
+      },
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "夏卉 FA017",
+        "en": "Summer Flower FA017",
+        "series": {
+          "zh": "珊瑚海岸/V",
+          "en": "Coral Coast/V"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%AE%89%E6%B4%81%E8%8E%89%E5%A8%9C",
+      "wears": {
+        "zh": "红色泳装、浅粉纱袍、银色腕饰与凉鞋",
+        "en": "red swimsuit, pale pink sheer robe, silver bracelets, sandals"
+      }
+    },
+    {
+      "id": "magallan",
+      "game": "Arknights",
+      "name": {
+        "zh": "麦哲伦",
+        "en": "Magallan"
+      },
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "回味冰霜雪",
+        "en": "Shaved-Ice Memories",
+        "series": {
+          "zh": "罗德厨房",
+          "en": "Rhodes Kitchen"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%BA%A6%E5%93%B2%E4%BC%A6",
+      "wears": {
+        "zh": "青白工作服与瓶罐腰包",
+        "en": "teal and white workwear, bottle-filled waist apron"
+      }
+    },
+    {
+      "id": "suzuran",
+      "game": "Arknights",
+      "name": {
+        "zh": "铃兰",
+        "en": "Suzuran"
+      },
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "雪霁",
+        "en": "Yukibare",
+        "series": {
+          "zh": "时代/XXII",
+          "en": "Epoque/XXII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%93%83%E5%85%B0",
+      "wears": {
+        "zh": "粉白和服、围裙、深色花纹裙与红色发带",
+        "en": "pink and white kimono, apron, dark flower-patterned skirt, red hairband"
+      }
+    },
+    {
+      "id": "skadi-the-corrupting-heart",
+      "game": "Arknights",
+      "name": {
+        "zh": "浊心斯卡蒂",
+        "en": "Skadi the Corrupting Heart"
+      },
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "红女爵",
+        "en": "Red Countess",
+        "series": {
+          "zh": "命途迭代/II",
+          "en": "Iteration Provident/II"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%B5%8A%E5%BF%83%E6%96%AF%E5%8D%A1%E8%92%82",
+      "wears": {
+        "zh": "黑荆棘冠、红紫银胸甲与红黑破边长裙",
+        "en": "black thorn crown, red and silver bodice, ragged red and black gown"
+      }
+    },
+    {
+      "id": "ling",
+      "game": "Arknights",
+      "name": {
+        "zh": "令",
+        "en": "Ling"
+      },
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "崖高梦远",
+        "en": "Towering is Cliff of Nostalgia",
+        "series": {
+          "zh": "国家地理",
+          "en": "Chinese National Geography"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E4%BB%A4",
+      "wears": {
+        "zh": "黑色短装、深蓝长袍、蓝色腰带与黑靴",
+        "en": "short black outfit, long dark blue robe, blue sash, black boots"
+      }
+    },
+    {
+      "id": "silence-the-paradigmatic",
+      "game": "Arknights",
+      "name": {
+        "zh": "淬羽赫默",
+        "en": "Silence the Paradigmatic"
+      },
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "栖息",
+        "en": "Habitat",
+        "series": {
+          "zh": "时代/XXXII",
+          "en": "Epoque/XXXII"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%B7%AC%E7%BE%BD%E8%B5%AB%E9%BB%98",
+      "wears": {
+        "zh": "深蓝上衣、古铜披袖、黑褶长裙与棕色系带靴",
+        "en": "dark blue top, bronze shawl, black pleated long skirt, brown laced boots"
       }
     },
     {
       "id": "virtuosa",
-      "displayName": "塑心",
-      "englishName": "Virtuosa",
-      "description": "拉特兰的萨科塔音乐家阿尔图罗，以从容微笑和安静倾听展现优雅、好奇而难以看透的气质。",
       "game": "Arknights",
-      "characterNotes": "docs/virtuosa.md",
-      "full": {
-        "file": "virtuosa.png",
-        "spriteVersionNumber": 2,
-        "format": "PNG",
-        "width": 1536,
-        "height": 2288,
-        "cellWidth": 192,
-        "cellHeight": 208,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6,
-          8,
-          8
-        ],
-        "sha256": "3e94fd5e2dfc825b59b6d8c636458ba554ab16b645748a183ce95bfa3b79d287"
+      "name": {
+        "zh": "塑心",
+        "en": "Virtuosa"
       },
-      "codexLocal": {
-        "directory": "codex/virtuosa",
-        "manifest": "codex/virtuosa/pet.json",
-        "spritesheet": "codex/virtuosa/spritesheet.webp",
-        "spriteVersionNumber": 1,
-        "format": "WebP lossless",
-        "width": 1536,
-        "height": 1872,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6
-        ],
-        "sha256": "7b7d5dde1f0576201240ff882a1252a8d83a9f98dd8c61092a891bf8f99d6c4e"
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "无我唯识",
+        "en": "Diversity Oneness",
+        "series": {
+          "zh": "忒斯特收藏/XIII",
+          "en": "Test Collection/XIII"
+        }
       },
-      "previews": {
-        "idle": "previews/virtuosa-idle.gif",
-        "animations": "previews/virtuosa-animations.gif",
-        "look": "previews/virtuosa-look.gif",
-        "contactSheet": "previews/virtuosa-contact-sheet.png"
-      },
-      "codexPets": {
-        "id": "arknights-virtuosa",
-        "url": "https://codex-pets.net/#/pets/arknights-virtuosa"
-      },
-      "shareUrl": "https://chatgpt.com/s/sharepet_6ad868358ea88191bed9284b2cfa6a38"
+      "reference": "https://prts.wiki/w/%E5%A1%91%E5%BF%83",
+      "wears": {
+        "zh": "黑晶小冠、黑紫蕾丝短裙与拖尾",
+        "en": "small black crystal crown, black and purple lace mini dress with a train"
+      }
     },
     {
-      "id": "clementia",
-      "displayName": "克莱门莎",
-      "englishName": "Clementia",
-      "description": "从容而细心的阿戈尔来客，以温和微笑、专注思考和耐心守候陪你工作。",
+      "id": "civilight-eterna",
       "game": "Arknights",
-      "characterNotes": "docs/clementia.md",
-      "full": {
-        "file": "clementia.png",
-        "spriteVersionNumber": 2,
-        "format": "PNG",
-        "width": 1536,
-        "height": 2288,
-        "cellWidth": 192,
-        "cellHeight": 208,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6,
-          8,
-          8
-        ],
-        "sha256": "ac60e198cd6c934047afaaa636f861d9485f274b88e65da1614573e6e303b53d"
+      "name": {
+        "zh": "魔王",
+        "en": "Civilight Eterna"
       },
-      "codexLocal": {
-        "directory": "codex/clementia",
-        "manifest": "codex/clementia/pet.json",
-        "spritesheet": "codex/clementia/spritesheet.webp",
-        "spriteVersionNumber": 1,
-        "format": "WebP lossless",
-        "width": 1536,
-        "height": 1872,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6
-        ],
-        "sha256": "4502142acd2af9e834193d235fa25d8bcdbf2942258c14ae671935c8065f0c47"
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "追悼",
+        "en": null,
+        "series": {
+          "zh": "时代/XLIX",
+          "en": "Epoque/XLIX"
+        }
       },
-      "previews": {
-        "idle": "previews/clementia-idle.gif",
-        "animations": "previews/clementia-animations.gif",
-        "look": "previews/clementia-look.gif",
-        "contactSheet": "previews/clementia-contact-sheet.png"
+      "reference": "https://prts.wiki/w/%E9%AD%94%E7%8E%8B",
+      "wears": {
+        "zh": "黑色哥特花冠、黑缎蕾丝长裙与白色羽翼",
+        "en": "black gothic flower crown, black satin lace gown, white wings"
+      }
+    },
+    {
+      "id": "raidian",
+      "game": "Arknights",
+      "name": {
+        "zh": "电弧",
+        "en": "Raidian"
       },
-      "codexPets": {
-        "id": "arknights-clementia",
-        "url": "https://codex-pets.net/#/pets/arknights-clementia"
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "乱数法则",
+        "en": null,
+        "series": {
+          "zh": "成就之星/VIII",
+          "en": "Achievement Star/VIII"
+        }
       },
-      "shareUrl": "https://chatgpt.com/s/sharepet_6ad8683770888191ba6e9e26c35cb9c8"
+      "reference": "https://prts.wiki/w/%E7%94%B5%E5%BC%A7",
+      "wears": {
+        "zh": "白衬衣、棕灰绿衬连帽披袍与厚底黑鞋",
+        "en": "white shirt, hooded brown-grey cloak with green lining, thick-soled black shoes"
+      }
+    },
+    {
+      "id": "haruka",
+      "game": "Arknights",
+      "name": {
+        "zh": "遥",
+        "en": "Haruka"
+      },
+      "class": "Supporter",
+      "outfit": {
+        "kind": "skin",
+        "zh": "常世之幻",
+        "en": null,
+        "series": {
+          "zh": "命途迭代",
+          "en": "Iteration Provident"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%81%A5",
+      "wears": {
+        "zh": "珊瑚枝头饰、紫色广袖与红金腰结",
+        "en": "coral-branch hairpieces, wide purple sleeves, red and gold waist bow"
+      }
+    },
+    {
+      "id": "astgenne-the-lightchaser",
+      "game": "Arknights",
+      "name": {
+        "zh": "溯光星源",
+        "en": "Astgenne the Lightchaser"
+      },
+      "class": "Supporter",
+      "outfit": {
+        "kind": "elite2",
+        "zh": "精英二服装",
+        "en": "Elite 2 outfit"
+      },
+      "reference": "https://prts.wiki/w/%E6%BA%AF%E5%85%89%E6%98%9F%E6%BA%90",
+      "wears": {
+        "zh": "象牙色短衣、黑色外套与星仪饰物",
+        "en": "ivory short outfit, black jacket, astrolabe ornaments"
+      }
+    },
+    {
+      "id": "nasti",
+      "game": "Arknights",
+      "name": {
+        "zh": "娜斯提",
+        "en": "Nasti"
+      },
+      "class": "Supporter",
+      "outfit": {
+        "kind": "elite2",
+        "zh": "精英二服装",
+        "en": "Elite 2 outfit"
+      },
+      "reference": "https://prts.wiki/w/%E5%A8%9C%E6%96%AF%E6%8F%90",
+      "wears": {
+        "zh": "白衫、条纹长裤与绿衬长外袍",
+        "en": "white shirt, striped trousers, long coat with green lining"
+      }
+    },
+    {
+      "id": "weedy",
+      "game": "Arknights",
+      "name": {
+        "zh": "温蒂",
+        "en": "Weedy"
+      },
+      "class": "Specialist",
+      "outfit": {
+        "kind": "skin",
+        "zh": "倾听",
+        "en": "Sedjem",
+        "series": {
+          "zh": "错位巡礼/I",
+          "en": "Misaligned Sightseer/I"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E6%B8%A9%E8%92%82",
+      "wears": {
+        "zh": "蓝白长裙与金色饰件",
+        "en": "blue and white gown with gold accents"
+      }
+    },
+    {
+      "id": "specter-the-unchained",
+      "game": "Arknights",
+      "name": {
+        "zh": "归溟幽灵鲨",
+        "en": "Specter the Unchained"
+      },
+      "class": "Specialist",
+      "outfit": {
+        "kind": "skin",
+        "zh": "生而为一",
+        "en": "Born as One",
+        "series": {
+          "zh": "斗争血脉/VI",
+          "en": "Bloodline of Combat/VI"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E5%BD%92%E6%BA%9F%E5%B9%BD%E7%81%B5%E9%B2%A8",
+      "wears": {
+        "zh": "黑红礼帽、黑色短裙装与红衬长摆",
+        "en": "black and red hat, short black dress, long red-lined tails"
+      }
+    },
+    {
+      "id": "texas-the-omertosa",
+      "game": "Arknights",
+      "name": {
+        "zh": "缄默德克萨斯",
+        "en": "Texas the Omertosa"
+      },
+      "class": "Specialist",
+      "outfit": {
+        "kind": "skin",
+        "zh": "破翼者",
+        "en": "Wingbreaker",
+        "series": {
+          "zh": "命途迭代",
+          "en": "Iteration Provident"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%BC%84%E9%BB%98%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF",
+      "wears": {
+        "zh": "黑银服装与红黑羽披",
+        "en": "black and silver outfit, red and black feathered cape"
+      }
+    },
+    {
+      "id": "kirin-r-yato",
+      "game": "Arknights",
+      "name": {
+        "zh": "麒麟R夜刀",
+        "en": "Kirin R Yato"
+      },
+      "class": "Specialist",
+      "outfit": {
+        "kind": "base",
+        "zh": "初始服装",
+        "en": "Default outfit"
+      },
+      "reference": "https://prts.wiki/w/%E9%BA%92%E9%BA%9FR%E5%A4%9C%E5%88%80",
+      "wears": {
+        "zh": "白色皮甲短装、毛边护腕与银白长靴",
+        "en": "short white leather armour, fur-trimmed bracers, silver-white tall boots"
+      }
+    },
+    {
+      "id": "swire-the-elegant-wit",
+      "game": "Arknights",
+      "name": {
+        "zh": "琳琅诗怀雅",
+        "en": "Swire the Elegant Wit"
+      },
+      "class": "Specialist",
+      "outfit": {
+        "kind": "skin",
+        "zh": "盛世之象",
+        "en": null,
+        "series": {
+          "zh": "国家图书馆",
+          "en": "National Library of China"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E7%90%B3%E7%90%85%E8%AF%97%E6%80%80%E9%9B%85",
+      "wears": {
+        "zh": "蓝白金长裙与长头纱，肩上趴着小虎",
+        "en": "blue, white and gold dress, long veil, a small tiger cub on the shoulder"
+      }
+    },
+    {
+      "id": "ela",
+      "game": "Arknights",
+      "name": {
+        "zh": "艾拉",
+        "en": "Ela"
+      },
+      "class": "Specialist",
+      "outfit": {
+        "kind": "skin",
+        "zh": "密室",
+        "en": "Safehouse",
+        "series": {
+          "zh": "彩虹六号：围攻/II",
+          "en": "Rainbow Six Siege/II"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E8%89%BE%E6%8B%89",
+      "wears": {
+        "zh": "浅灰针织帽、银灰短外套与紫色短上衣",
+        "en": "light grey knit cap, silver-grey cropped jacket, purple crop top"
+      }
+    },
+    {
+      "id": "ascalon",
+      "game": "Arknights",
+      "name": {
+        "zh": "阿斯卡纶",
+        "en": "Ascalon"
+      },
+      "class": "Specialist",
+      "outfit": {
+        "kind": "skin",
+        "zh": "趋光之暗",
+        "en": "Phototaxis",
+        "series": {
+          "zh": "命途迭代/IV",
+          "en": "Iteration Provident/IV"
+        }
+      },
+      "reference": "https://prts.wiki/w/%E9%98%BF%E6%96%AF%E5%8D%A1%E7%BA%B6",
+      "wears": {
+        "zh": "象牙与橄榄色兜帽长袍",
+        "en": "long hooded robe in ivory and olive"
+      }
+    },
+    {
+      "id": "exusiai-the-new-covenant",
+      "game": "Arknights",
+      "name": {
+        "zh": "新约能天使",
+        "en": "Exusiai the New Covenant"
+      },
+      "class": "Specialist",
+      "outfit": {
+        "kind": "elite2",
+        "zh": "精英二服装",
+        "en": "Elite 2 outfit"
+      },
+      "reference": "https://prts.wiki/w/%E6%96%B0%E7%BA%A6%E8%83%BD%E5%A4%A9%E4%BD%BF",
+      "wears": {
+        "zh": "黑红长外套与白色内搭",
+        "en": "long black and red coat over white"
+      }
+    },
+    {
+      "id": "angelina-the-mellow-wish",
+      "game": "Arknights",
+      "name": {
+        "zh": "予愿安洁莉娜",
+        "en": "Angelina the Mellow Wish"
+      },
+      "class": "Specialist",
+      "outfit": {
+        "kind": "elite2",
+        "zh": "精英二服装",
+        "en": "Elite 2 outfit"
+      },
+      "reference": "https://prts.wiki/w/%E4%BA%88%E6%84%BF%E5%AE%89%E6%B4%81%E8%8E%89%E5%A8%9C",
+      "wears": {
+        "zh": "红黑外套与白色百褶裙",
+        "en": "red and black jacket, white pleated skirt"
+      }
     },
     {
       "id": "arknights-endfield-si",
-      "displayName": "祀",
-      "englishName": "Si",
-      "description": "爱新鲜又有些小得意的祀，以专注思考、俏皮招呼和细心陪伴与你一起工作。",
       "game": "Arknights: Endfield",
-      "characterNotes": "docs/arknights-endfield-si.md",
-      "full": {
-        "file": "arknights-endfield-si.png",
-        "spriteVersionNumber": 2,
-        "format": "PNG",
-        "width": 1536,
-        "height": 2288,
-        "cellWidth": 192,
-        "cellHeight": 208,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6,
-          8,
-          8
-        ],
-        "sha256": "82effd55d8b2384523b3760f50215b6205d7d21693cd11b1639e98644b4f55c5"
+      "name": {
+        "zh": "祀",
+        "en": "Si"
       },
-      "codexLocal": {
-        "directory": "codex/arknights-endfield-si",
-        "manifest": "codex/arknights-endfield-si/pet.json",
-        "spritesheet": "codex/arknights-endfield-si/spritesheet.webp",
-        "spriteVersionNumber": 1,
-        "format": "WebP lossless",
-        "width": 1536,
-        "height": 1872,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6
-        ],
-        "sha256": "a28034f333054395b5d2f3ef010a59fb4bba1d0eb2ec857ac38e02e8e9ae159f"
+      "class": "Supporter",
+      "outfit": {
+        "kind": "base",
+        "zh": "默认服装",
+        "en": "Default outfit"
       },
-      "previews": {
-        "idle": "previews/arknights-endfield-si-idle.gif",
-        "animations": "previews/arknights-endfield-si-animations.gif",
-        "look": "previews/arknights-endfield-si-look.gif",
-        "contactSheet": "previews/arknights-endfield-si-contact-sheet.png",
-        "runningRight": "previews/arknights-endfield-si-running-right.gif",
-        "runningLeft": "previews/arknights-endfield-si-running-left.gif"
-      },
-      "codexPets": {
-        "id": "arknights-endfield-si",
-        "url": "https://codex-pets.net/#/pets/arknights-endfield-si"
-      },
-      "shareUrl": "https://chatgpt.com/s/sharepet_6ad949b3c0d08191ad1966c0765e2895"
-    },
-    {
-      "id": "amiya",
-      "displayName": "阿米娅",
-      "englishName": "Amiya",
-      "description": "穿着罗德岛黑蓝外套的阿米娅，以温和微笑与认真思考陪伴工作。",
-      "game": "Arknights",
-      "characterNotes": "docs/amiya.md",
-      "full": {
-        "file": "amiya.png",
-        "spriteVersionNumber": 2,
-        "format": "PNG",
-        "width": 1536,
-        "height": 2288,
-        "cellWidth": 192,
-        "cellHeight": 208,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6,
-          8,
-          8
-        ],
-        "sha256": "bfe8788b6990130dd8a0de1315f39b40109b5f10752a386c3729f4533d537e6f"
-      },
-      "codexLocal": {
-        "directory": "codex/amiya",
-        "manifest": "codex/amiya/pet.json",
-        "spritesheet": "codex/amiya/spritesheet.webp",
-        "spriteVersionNumber": 1,
-        "format": "WebP lossless",
-        "width": 1536,
-        "height": 1872,
-        "framesPerRow": [
-          6,
-          8,
-          8,
-          4,
-          5,
-          8,
-          6,
-          6,
-          6
-        ],
-        "sha256": "2b92d8d8f8c396a82933f927906f14ba1b5844d2e5d03cdb285cc43b504a4e88"
-      },
-      "previews": {
-        "idle": "previews/amiya-idle.gif",
-        "animations": "previews/amiya-animations.gif",
-        "look": "previews/amiya-look.gif",
-        "runningRight": "previews/amiya-running-right.gif",
-        "runningLeft": "previews/amiya-running-left.gif",
-        "contactSheet": "previews/amiya-contact-sheet.png",
-        "portrait": "amiya-portrait.png"
-      },
-      "shareUrl": "https://chatgpt.com/s/sharepet_6b10e5506bac8191bcf7910562ae8b61",
-      "codexPets": {
-        "id": "arknights-amiya",
-        "url": "https://codex-pets.net/#/pets/arknights-amiya"
+      "reference": "https://endfield.gg/operators/si/",
+      "wears": {
+        "zh": "蓝白双排扣短裙、黑色披肩、深蓝长手套与短靴",
+        "en": "blue and white double-breasted mini dress, black shawl, long navy gloves, ankle boots"
       }
     }
   ]

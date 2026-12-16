@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install the bundled native Codex v1 pets without replacing existing pets."""
+"""Install pets from this repository into your local Codex pets folder."""
 
 import argparse
 import json
@@ -8,95 +8,75 @@ from pathlib import Path
 import shutil
 import sys
 
-
-PACKAGE_ROOT = Path(__file__).resolve().parent / "codex"
-PACKAGE_FILES = ("pet.json", "spritesheet.webp")
-
-
-def discover_packages():
-    if PACKAGE_ROOT.is_symlink() or not PACKAGE_ROOT.is_dir():
-        raise ValueError(f"Missing regular package directory: {PACKAGE_ROOT}")
-    packages = sorted(
-        path.name for path in PACKAGE_ROOT.iterdir()
-        if path.is_dir() and not path.is_symlink()
-    )
-    if not packages:
-        raise ValueError(f"No pet packages found under: {PACKAGE_ROOT}")
-    return packages
+ROOT = Path(__file__).resolve().parent
+FILES = ("pet.json", "spritesheet.webp")
 
 
-def validate_package(slug):
-    source = PACKAGE_ROOT / slug
-    for filename in PACKAGE_FILES:
-        path = source / filename
-        if path.is_symlink() or not path.is_file():
-            raise ValueError(f"Missing regular package file: {path}")
-    with (source / "pet.json").open(encoding="utf-8") as handle:
-        manifest = json.load(handle)
-    if not isinstance(manifest, dict):
-        raise ValueError(f"Invalid pet.json object: {source}")
-    for field in ("id", "displayName", "description", "spritesheetPath"):
-        value = manifest.get(field)
-        if not isinstance(value, str) or not value.strip():
-            raise ValueError(f"Invalid or missing {field}: {source / 'pet.json'}")
-    if manifest["id"] != slug:
-        raise ValueError(f"Pet ID must match package name {slug!r}: {source}")
-    if manifest["spritesheetPath"] != "spritesheet.webp":
-        raise ValueError(f"spritesheetPath must be spritesheet.webp: {source}")
-    return source, manifest
+def load_roster():
+    pets = json.loads((ROOT / "pets.json").read_text(encoding="utf-8"))["pets"]
+    for pet in pets:
+        for name in FILES:
+            path = ROOT / "pets" / pet["id"] / name
+            if path.is_symlink() or not path.is_file():
+                raise ValueError(f"Missing file: {path}")
+    return pets
+
+
+def find(pets, query):
+    """Match an ID, or an exact Chinese or English name."""
+    wanted = query.strip().casefold()
+    for pet in pets:
+        if wanted in (pet["id"], pet["name"]["zh"].casefold(), pet["name"]["en"].casefold()):
+            return pet
+    return None
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "pets", nargs="*", metavar="PET",
-        help="pet IDs to install; installs all available pets when omitted",
-    )
-    parser.add_argument(
-        "--list", action="store_true",
-        help="list available pet IDs and display names without installing",
-    )
-    parser.add_argument(
-        "--dest", type=Path,
-        default=Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")) / "pets",
-        help="alternate pets root (default: $CODEX_HOME/pets or ~/.codex/pets)",
-    )
+    parser.add_argument("pets", nargs="*", metavar="PET",
+                        help="pet ID, Chinese name or English name, e.g. suzuran or 铃兰")
+    parser.add_argument("--list", action="store_true", help="list every pet and exit")
+    parser.add_argument("--all", action="store_true", help="install every pet")
+    parser.add_argument("--dest", type=Path,
+                        default=Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")) / "pets",
+                        help="pets folder (default: $CODEX_HOME/pets or ~/.codex/pets)")
     args = parser.parse_args()
-    if args.list and args.pets:
-        parser.error("--list cannot be combined with pet IDs")
-    destination = args.dest.expanduser().absolute()
     created = []
     try:
-        available = discover_packages()
-        unknown = [slug for slug in args.pets if slug not in available]
-        if unknown:
-            parser.error(f"unknown pet ID(s): {', '.join(unknown)}; use --list to see available pets")
-        selected = list(dict.fromkeys(args.pets or available))
-        packages = [(slug, *validate_package(slug)) for slug in selected]
+        roster = load_roster()
         if args.list:
-            print("ID\tNAME")
-            for slug, _, manifest in packages:
-                print(f"{slug}\t{manifest['displayName']}")
+            for pet in roster:
+                outfit = pet["outfit"]
+                print(f"{pet['id']}\t{pet['name']['zh']} / {pet['name']['en']}\t{outfit['zh']}")
             return 0
-        for slug, _, _ in packages:
-            target = destination / slug
+        if args.all == bool(args.pets):
+            parser.error("name at least one pet, or use --all (see --list)")
+        selected = roster if args.all else []
+        for query in args.pets:
+            pet = find(roster, query)
+            if pet is None:
+                parser.error(f"unknown pet: {query} (see --list)")
+            if pet not in selected:
+                selected.append(pet)
+        destination = args.dest.expanduser().absolute()
+        for pet in selected:
+            target = destination / pet["id"]
             if target.exists() or target.is_symlink():
-                raise FileExistsError(f"Refusing to replace existing target: {target}")
-        destination.mkdir(parents=True, exist_ok=True)
-        for slug, source, _ in packages:
-            target = destination / slug
-            target.mkdir()
+                raise FileExistsError(f"Already installed, nothing changed: {target}")
+        for pet in selected:
+            target = destination / pet["id"]
+            target.mkdir(parents=True)
             created.append(target)
-            for filename in PACKAGE_FILES:
-                shutil.copy2(source / filename, target / filename)
-    except (OSError, ValueError) as error:
+            for name in FILES:
+                shutil.copy2(ROOT / "pets" / pet["id"] / name, target / name)
+    except (OSError, ValueError, KeyError) as error:
         for target in reversed(created):
-            shutil.rmtree(target)
+            shutil.rmtree(target, ignore_errors=True)
         print(f"Error: {error}", file=sys.stderr)
         return 1
     for target in created:
         print(f"Installed: {target}")
-    print("Open Settings > Pets > Refresh, then choose your pet.")
+    print("In the app, open Settings > Mini & Pets, press Refresh, then choose your pet.")
     return 0
 
 
