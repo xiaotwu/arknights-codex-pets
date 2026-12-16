@@ -14,11 +14,11 @@
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 干员 | 装扮 | 服饰 | 出处 |
 | :---: | --- | --- | --- | --- |
-| <a href="previews/bagpipe.webp"><img src="previews/thumbs/bagpipe.webp" height="130" alt="风笛"></a> | **风笛**<br>Bagpipe<br>`bagpipe` | **「皇后一号」**<br>啸风 | 黑白紫金配色的赛车风短装、小帽与紫色长靴 | [资料](https://prts.wiki/w/%E9%A3%8E%E7%AC%9B) |
-| <a href="previews/saileach.webp"><img src="previews/thumbs/saileach.webp" height="130" alt="琴柳"></a> | **琴柳**<br>Saileach<br>`saileach` | **「夏卉 FA317」**<br>珊瑚海岸/XI | 白色荷叶绑带上衣、酒红裙装与红花发箍 | [资料](https://prts.wiki/w/%E7%90%B4%E6%9F%B3) |
+| <a href="previews/bagpipe.webp"><img src="previews/thumbs/bagpipe.webp" height="130" alt="风笛"></a> | **风笛**<br>Bagpipe<br>`bagpipe` | **「皇后一号」**<br>啸风 | 靛蓝与黄边短上衣、白紫外袖、黄白格短裙、左右异色的过膝长靴与深蓝帽 | [资料](https://prts.wiki/w/%E9%A3%8E%E7%AC%9B) |
+| <a href="previews/saileach.webp"><img src="previews/thumbs/saileach.webp" height="130" alt="琴柳"></a> | **琴柳**<br>Saileach<br>`saileach` | **「夏卉 FA317」**<br>珊瑚海岸/XI | 白色露肩上衣配暗红交叉绑带、珍珠腰链、暗红长摆与红花发箍 | [资料](https://prts.wiki/w/%E7%90%B4%E6%9F%B3) |
 | <a href="previews/flametail.webp"><img src="previews/thumbs/flametail.webp" height="130" alt="焰尾"></a> | **焰尾**<br>Flametail<br>`flametail` | **「小健将」**<br>成就之星/II | 护目镜、黄围巾、橙色短上衣与浅灰短裤 | [资料](https://prts.wiki/w/%E7%84%B0%E5%B0%BE) |
-| <a href="previews/ines.webp"><img src="previews/thumbs/ines.webp" height="130" alt="伊内丝"></a> | **伊内丝**<br>Ines<br>`ines` | **「燃烧天穹下」**<br>斗争血脉/VIII | 银色铠甲、红边黑裙与披风 | [资料](https://prts.wiki/w/%E4%BC%8A%E5%86%85%E4%B8%9D) |
-| <a href="previews/muelsyse.webp"><img src="previews/thumbs/muelsyse.webp" height="130" alt="缪尔赛思"></a> | **缪尔赛思**<br>Muelsyse<br>`muelsyse` | **「新枝」**<br>斗争血脉/VIII | 银白折叠长裙、青绿金色饰带与枝冠，赤足 | [资料](https://prts.wiki/w/%E7%BC%AA%E5%B0%94%E8%B5%9B%E6%80%9D) |
+| <a href="previews/ines.webp"><img src="previews/thumbs/ines.webp" height="130" alt="伊内丝"></a> | **伊内丝**<br>Ines<br>`ines` | **「燃烧天穹下」**<br>斗争血脉/VIII | 银色胸甲与护手、白立领配红领饰、银灰渐变焦黑的破边长裙与黑披风 | [资料](https://prts.wiki/w/%E4%BC%8A%E5%86%85%E4%B8%9D) |
+| <a href="previews/muelsyse.webp"><img src="previews/thumbs/muelsyse.webp" height="130" alt="缪尔赛思"></a> | **缪尔赛思**<br>Muelsyse<br>`muelsyse` | **「新枝」**<br>斗争血脉/VIII | 高领白色针织褶裙、青色长飘带、灰褐与青色披风与橙色枝角，赤足 | [资料](https://prts.wiki/w/%E7%BC%AA%E5%B0%94%E8%B5%9B%E6%80%9D) |
 | <a href="previews/vulpisfoglia.webp"><img src="previews/thumbs/vulpisfoglia.webp" height="130" alt="忍冬"></a> | **忍冬**<br>Vulpisfoglia<br>`vulpisfoglia` | **「失焦」**<br>时代/LV | 浅紫缎裙、深青花袍与紫花饰 | [资料](https://prts.wiki/w/%E5%BF%8D%E5%86%AC) |
 
 <a id="guard"></a>
@@ -27,20 +27,20 @@
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 干员 | 装扮 | 服饰 | 出处 |
 | :---: | --- | --- | --- | --- |
-| <a href="previews/surtr.webp"><img src="previews/thumbs/surtr.webp" height="130" alt="史尔特尔"></a> | **史尔特尔**<br>Surtr<br>`surtr` | **「超然序曲」**<br>音律联觉/VII | 白金层叠礼裙、橙金渐变裙摆与金色花饰 | [资料](https://prts.wiki/w/%E5%8F%B2%E5%B0%94%E7%89%B9%E5%B0%94) |
-| <a href="previews/irene.webp"><img src="previews/thumbs/irene.webp" height="130" alt="艾丽妮"></a> | **艾丽妮**<br>Irene<br>`irene` | **「飞羽」**<br>音律联觉/III | 黑白灰荷叶裙、浅色头纱与洋红蝴蝶结飘带 | [资料](https://prts.wiki/w/%E8%89%BE%E4%B8%BD%E5%A6%AE) |
+| <a href="previews/surtr.webp"><img src="previews/thumbs/surtr.webp" height="130" alt="史尔特尔"></a> | **史尔特尔**<br>Surtr<br>`surtr` | **「超然序曲」**<br>音律联觉/VII | 象牙白抹胸长裙、金叶腰带与臂环、焦褐火光裙摆 | [资料](https://prts.wiki/w/%E5%8F%B2%E5%B0%94%E7%89%B9%E5%B0%94) |
+| <a href="previews/irene.webp"><img src="previews/thumbs/irene.webp" height="130" alt="艾丽妮"></a> | **艾丽妮**<br>Irene<br>`irene` | **「飞羽」**<br>音律联觉/III | 白色荷叶发箍、浅灰围裙长裙、黑色蕾丝腰围、黑手套与粉色飘带 | [资料](https://prts.wiki/w/%E8%89%BE%E4%B8%BD%E5%A6%AE) |
 | <a href="previews/gavial-the-invincible.webp"><img src="previews/thumbs/gavial-the-invincible.webp" height="130" alt="百炼嘉维尔"></a> | **百炼嘉维尔**<br>Gavial the Invincible<br>`gavial-the-invincible` | **「悠然假日 HD26」**<br>珊瑚海岸/XII | 白色海盗式帽、蓝色镜片、深蓝泳装上衣、灰短裤与蓝白外套 | [资料](https://prts.wiki/w/%E7%99%BE%E7%82%BC%E5%98%89%E7%BB%B4%E5%B0%94) |
-| <a href="previews/qiubai.webp"><img src="previews/thumbs/qiubai.webp" height="130" alt="仇白"></a> | **仇白**<br>Qiubai<br>`qiubai` | **「霜林醉」**<br>国家地理 | 金色镂空斗笠、白衣、浅棕外套、黑靴与红肩带 | [资料](https://prts.wiki/w/%E4%BB%87%E7%99%BD) |
-| <a href="previews/viviana.webp"><img src="previews/thumbs/viviana.webp" height="130" alt="薇薇安娜"></a> | **薇薇安娜**<br>Viviana<br>`viviana` | **「还愿礼」**<br>时代/LIX | 白金长裙、白蝴蝶结与花饰，腰间饰淡紫宝石 | [资料](https://prts.wiki/w/%E8%96%87%E8%96%87%E5%AE%89%E5%A8%9C) |
-| <a href="previews/degenbrecher.webp"><img src="previews/thumbs/degenbrecher.webp" height="130" alt="锏"></a> | **锏**<br>Degenbrecher<br>`degenbrecher` | **「暗月的影子」**<br>巫异盛宴/V | 黑色巫师帽、黑金服装与蓝紫披风 | [资料](https://prts.wiki/w/%E9%94%8F) |
+| <a href="previews/qiubai.webp"><img src="previews/thumbs/qiubai.webp" height="130" alt="仇白"></a> | **仇白**<br>Qiubai<br>`qiubai` | **「霜林醉」**<br>国家地理 | 竹骨镂空斗笠、白色高领与长衫、渐变近黑的无袖长外套、红绳葫芦与黑色长靴 | [资料](https://prts.wiki/w/%E4%BB%87%E7%99%BD) |
+| <a href="previews/viviana.webp"><img src="previews/thumbs/viviana.webp" height="130" alt="薇薇安娜"></a> | **薇薇安娜**<br>Viviana<br>`viviana` | **「还愿礼」**<br>时代/LIX | 象牙白露肩长裙、橙金细缎带、白色蕾丝长手套与白蝴蝶结 | [资料](https://prts.wiki/w/%E8%96%87%E8%96%87%E5%AE%89%E5%A8%9C) |
+| <a href="previews/degenbrecher.webp"><img src="previews/thumbs/degenbrecher.webp" height="130" alt="锏"></a> | **锏**<br>Degenbrecher<br>`degenbrecher` | **「暗月的影子」**<br>巫异盛宴/V | 银饰与大角的黑巫师帽、黑色蕾丝领饰、黑色紧身衣裙、长手套与灰紫里衬披风 | [资料](https://prts.wiki/w/%E9%94%8F) |
 | <a href="previews/pepe.webp"><img src="previews/thumbs/pepe.webp" height="130" alt="佩佩"></a> | **佩佩**<br>Pepe<br>`pepe` | **「星移」**<br>错位巡礼/II | 金带蓝花头饰、白金外袍与深紫短裙 | [资料](https://prts.wiki/w/%E4%BD%A9%E4%BD%A9) |
-| <a href="previews/vina-victoria.webp"><img src="previews/thumbs/vina-victoria.webp" height="130" alt="维娜·维多利亚"></a> | **维娜·维多利亚**<br>Vina Victoria<br>`vina-victoria` | **「光耀之途」**<br>时代/XLIX | 小金冠、象牙白长裙与红衬黑披风 | [资料](https://prts.wiki/w/%E7%BB%B4%E5%A8%9C%C2%B7%E7%BB%B4%E5%A4%9A%E5%88%A9%E4%BA%9A) |
+| <a href="previews/vina-victoria.webp"><img src="previews/thumbs/vina-victoria.webp" height="130" alt="维娜·维多利亚"></a> | **维娜·维多利亚**<br>Vina Victoria<br>`vina-victoria` | **「光耀之途」**<br>时代/XLIX | 金色额环、白色垂褶短裙与金链、红里衬黑长披风与灰色薄纱下摆 | [资料](https://prts.wiki/w/%E7%BB%B4%E5%A8%9C%C2%B7%E7%BB%B4%E5%A4%9A%E5%88%A9%E4%BA%9A) |
 | <a href="previews/entelechia.webp"><img src="previews/thumbs/entelechia.webp" height="130" alt="隐德来希"></a> | **隐德来希**<br>Entelechia<br>`entelechia` | **「耀目之蓝」**<br>寒武纪/V | 蓝带黑帽、钴蓝外套与双镜相机 | [资料](https://prts.wiki/w/%E9%9A%90%E5%BE%B7%E6%9D%A5%E5%B8%8C) |
-| <a href="previews/leizi-the-thunderbringer.webp"><img src="previews/thumbs/leizi-the-thunderbringer.webp" height="130" alt="司霆惊蛰"></a> | **司霆惊蛰**<br>Leizi the Thunderbringer<br>`leizi-the-thunderbringer` | **「血翼蔷薇」**<br>成就之星/VIII | 酒红黑裙装、金色单肩甲、玫瑰头饰与深色长靴 | [资料](https://prts.wiki/w/%E5%8F%B8%E9%9C%86%E6%83%8A%E8%9B%B0) |
-| <a href="previews/togawa-sakiko.webp"><img src="previews/thumbs/togawa-sakiko.webp" height="130" alt="丰川祥子"></a> | **丰川祥子**<br>Togawa Sakiko<br>`togawa-sakiko` | **精英二服装** | 黑色小头饰、红黑束腰上衣与灰白层叠裙 | [资料](https://prts.wiki/w/%E4%B8%B0%E5%B7%9D%E7%A5%A5%E5%AD%90) |
+| <a href="previews/leizi-the-thunderbringer.webp"><img src="previews/thumbs/leizi-the-thunderbringer.webp" height="130" alt="司霆惊蛰"></a> | **司霆惊蛰**<br>Leizi the Thunderbringer<br>`leizi-the-thunderbringer` | **「血翼蔷薇」**<br>成就之星/VIII | 玫瑰与烛台头饰、金色单肩甲、黑红短披肩与荷叶短裙、深蓝系带长靴 | [资料](https://prts.wiki/w/%E5%8F%B8%E9%9C%86%E6%83%8A%E8%9B%B0) |
+| <a href="previews/togawa-sakiko.webp"><img src="previews/thumbs/togawa-sakiko.webp" height="130" alt="丰川祥子"></a> | **丰川祥子**<br>Togawa Sakiko<br>`togawa-sakiko` | **精英二服装** | 深红短袖上衣、黑色褶饰领与束腰、灰粉与黑色层叠裙、黑蕾丝手套 | [资料](https://prts.wiki/w/%E4%B8%B0%E5%B7%9D%E7%A5%A5%E5%AD%90) |
 | <a href="previews/chen-the-dawnstreak.webp"><img src="previews/thumbs/chen-the-dawnstreak.webp" height="130" alt="赤刃明霄陈"></a> | **赤刃明霄陈**<br>Ch'en the Dawnstreak<br>`chen-the-dawnstreak` | **初始服装** | 灰黑护甲、红衬开叉长衣与黑靴 | [资料](https://prts.wiki/w/%E8%B5%A4%E5%88%83%E6%98%8E%E9%9C%84%E9%99%88) |
-| <a href="previews/zima-the-raging-tide.webp"><img src="previews/thumbs/zima-the-raging-tide.webp" height="130" alt="怒潮凛冬"></a> | **怒潮凛冬**<br>Zima the Raging Tide<br>`zima-the-raging-tide` | **精英二服装** | 深蓝红边帽、棕色毛绒外套、百褶裙与酒红长袜 | [资料](https://prts.wiki/w/%E6%80%92%E6%BD%AE%E5%87%9B%E5%86%AC) |
-| <a href="previews/clementia.webp"><img src="previews/thumbs/clementia.webp" height="130" alt="克莱门莎"></a> | **克莱门莎**<br>Clementia<br>`clementia` | **精英二服装** | 黑白金长裙与蓝色腰间缎带 | [资料](https://prts.wiki/w/%E5%85%8B%E8%8E%B1%E9%97%A8%E8%8E%8E) |
+| <a href="previews/zima-the-raging-tide.webp"><img src="previews/thumbs/zima-the-raging-tide.webp" height="130" alt="怒潮凛冬"></a> | **怒潮凛冬**<br>Zima the Raging Tide<br>`zima-the-raging-tide` | **精英二服装** | 深蓝护耳帽、红领巾、毛领棕皮外套、卡其百褶裙与酒红长袜 | [资料](https://prts.wiki/w/%E6%80%92%E6%BD%AE%E5%87%9B%E5%86%AC) |
+| <a href="previews/clementia.webp"><img src="previews/thumbs/clementia.webp" height="130" alt="克莱门莎"></a> | **克莱门莎**<br>Clementia<br>`clementia` | **精英二服装** | 黑色高领紧身衣、金色护腕、垂落的白色外袍、蓝色细带与白色高跟鞋 | [资料](https://prts.wiki/w/%E5%85%8B%E8%8E%B1%E9%97%A8%E8%8E%8E) |
 | <a href="previews/talulah.webp"><img src="previews/thumbs/talulah.webp" height="130" alt="塔露拉"></a> | **塔露拉**<br>Talulah<br>`talulah` | **初始服装** | 黑红长外套、白褶内裙与黑靴 | [资料](https://prts.wiki/w/%E5%A1%94%E9%9C%B2%E6%8B%89) |
 
 <a id="defender"></a>
@@ -50,7 +50,7 @@
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 干员 | 装扮 | 服饰 | 出处 |
 | :---: | --- | --- | --- | --- |
 | <a href="previews/nian.webp"><img src="previews/thumbs/nian.webp" height="130" alt="年"></a> | **年**<br>Nian<br>`nian` | **「霹雳导演」**<br>中国电影资料馆 | 红镜片墨镜、黑白金不对称衣裤与红手套 | [资料](https://prts.wiki/w/%E5%B9%B4) |
-| <a href="previews/eunectes.webp"><img src="previews/thumbs/eunectes.webp" height="130" alt="森蚺"></a> | **森蚺**<br>Eunectes<br>`eunectes` | **「熔锻铸匠」**<br>斗争血脉/III | 白灰短上衣、工装裤与工具腰包 | [资料](https://prts.wiki/w/%E6%A3%AE%E8%9A%BA) |
+| <a href="previews/eunectes.webp"><img src="previews/thumbs/eunectes.webp" height="130" alt="森蚺"></a> | **森蚺**<br>Eunectes<br>`eunectes` | **「熔锻铸匠」**<br>斗争血脉/III | 白色破边短背心、深棕工装裤、黑黄工具包、工作手套与黑黄工作靴 | [资料](https://prts.wiki/w/%E6%A3%AE%E8%9A%BA) |
 | <a href="previews/blemishine.webp"><img src="previews/thumbs/blemishine.webp" height="130" alt="瑕光"></a> | **瑕光**<br>Blemishine<br>`blemishine` | **「善良坚强之心」**<br>小马宝莉 | 白粉金三色层褶裙 | [资料](https://prts.wiki/w/%E7%91%95%E5%85%89) |
 | <a href="previews/mudrock.webp"><img src="previews/thumbs/mudrock.webp" height="130" alt="泥岩"></a> | **泥岩**<br>Mudrock<br>`mudrock` | **「静谧午夜 DN06」**<br>珊瑚海岸/VI | 绿色裹胸、白蝴蝶结、层叠绿裙与腿带，赤足 | [资料](https://prts.wiki/w/%E6%B3%A5%E5%B2%A9) |
 | <a href="previews/horn.webp"><img src="previews/thumbs/horn.webp" height="130" alt="号角"></a> | **号角**<br>Horn<br>`horn` | **「化花」**<br>时代/XXIV | 花饰深色发带、象牙色层叠长裙与绑带凉鞋 | [资料](https://prts.wiki/w/%E5%8F%B7%E8%A7%92) |
@@ -75,7 +75,7 @@
 | <a href="previews/fiammetta.webp"><img src="previews/thumbs/fiammetta.webp" height="130" alt="菲亚梅塔"></a> | **菲亚梅塔**<br>Fiammetta<br>`fiammetta` | **「至圣誓言」**<br>巫异盛宴/IV | 银饰羽冠、象牙白胸甲、黑银护甲与红白长斗篷 | [资料](https://prts.wiki/w/%E8%8F%B2%E4%BA%9A%E6%A2%85%E5%A1%94) |
 | <a href="previews/pozemka.webp"><img src="previews/thumbs/pozemka.webp" height="130" alt="鸿雪"></a> | **鸿雪**<br>Pozëmka<br>`pozemka` | **「行梦侧畔」**<br>0011/韵系列/VII | 蓝金刺绣长裙、白色宽袖外袍与花饰足链 | [资料](https://prts.wiki/w/%E9%B8%BF%E9%9B%AA) |
 | <a href="previews/typhon.webp"><img src="previews/thumbs/typhon.webp" height="130" alt="提丰"></a> | **提丰**<br>Typhon<br>`typhon` | **「温差 RT.RX07」**<br>珊瑚海岸/XVII | 黑色荷叶上衣、灰紫短裙、青色饰带与厚底凉鞋 | [资料](https://prts.wiki/w/%E6%8F%90%E4%B8%B0) |
-| <a href="previews/ray.webp"><img src="previews/thumbs/ray.webp" height="130" alt="莱伊"></a> | **莱伊**<br>Ray<br>`ray` | **「夏卉 FA098」**<br>珊瑚海岸/XXII | 粉色墨镜、白深蓝泳装、白色荷叶外衫与花饰凉鞋 | [资料](https://prts.wiki/w/%E8%8E%B1%E4%BC%8A) |
+| <a href="previews/ray.webp"><img src="previews/thumbs/ray.webp" height="130" alt="莱伊"></a> | **莱伊**<br>Ray<br>`ray` | **「夏卉 FA098」**<br>珊瑚海岸/XXII | 粉框墨镜、白色系结上衣、深蓝短裤、粉色腰绳、白色薄衫与浅蓝厚底凉鞋 | [资料](https://prts.wiki/w/%E8%8E%B1%E4%BC%8A) |
 | <a href="previews/wisadel.webp"><img src="previews/thumbs/wisadel.webp" height="130" alt="维什戴尔"></a> | **维什戴尔**<br>Wiš'adel<br>`wisadel` | **「超新星」**<br>忒斯特收藏/XV | 黑色上衣、深蓝黑白破边长衣、破纹丝袜与高靴 | [资料](https://prts.wiki/w/%E7%BB%B4%E4%BB%80%E6%88%B4%E5%B0%94) |
 | <a href="previews/lemuen.webp"><img src="previews/thumbs/lemuen.webp" height="130" alt="蕾缪安"></a> | **蕾缪安**<br>Lemuen<br>`lemuen` | **「暮星安魂曲」**<br>音律联觉/VIII | 白金头纱长裙、金色鸟喙面饰与星形项链 | [资料](https://prts.wiki/w/%E8%95%BE%E7%BC%AA%E5%AE%89) |
 
@@ -120,8 +120,8 @@
 | <a href="previews/angelina.webp"><img src="previews/thumbs/angelina.webp" height="130" alt="安洁莉娜"></a> | **安洁莉娜**<br>Angelina<br>`angelina` | **「夏卉 FA017」**<br>珊瑚海岸/V | 红色泳装、浅粉纱袍、银色腕饰与凉鞋 | [资料](https://prts.wiki/w/%E5%AE%89%E6%B4%81%E8%8E%89%E5%A8%9C) |
 | <a href="previews/magallan.webp"><img src="previews/thumbs/magallan.webp" height="130" alt="麦哲伦"></a> | **麦哲伦**<br>Magallan<br>`magallan` | **「回味冰霜雪」**<br>罗德厨房 | 青白工作服与瓶罐腰包 | [资料](https://prts.wiki/w/%E9%BA%A6%E5%93%B2%E4%BC%A6) |
 | <a href="previews/suzuran.webp"><img src="previews/thumbs/suzuran.webp" height="130" alt="铃兰"></a> | **铃兰**<br>Suzuran<br>`suzuran` | **「雪霁」**<br>时代/XXII | 粉白和服、围裙、深色花纹裙与红色发带 | [资料](https://prts.wiki/w/%E9%93%83%E5%85%B0) |
-| <a href="previews/skadi-the-corrupting-heart.webp"><img src="previews/thumbs/skadi-the-corrupting-heart.webp" height="130" alt="浊心斯卡蒂"></a> | **浊心斯卡蒂**<br>Skadi the Corrupting Heart<br>`skadi-the-corrupting-heart` | **「红女爵」**<br>命途迭代/II | 黑荆棘冠、红紫银胸甲与红黑破边长裙 | [资料](https://prts.wiki/w/%E6%B5%8A%E5%BF%83%E6%96%AF%E5%8D%A1%E8%92%82) |
-| <a href="previews/ling.webp"><img src="previews/thumbs/ling.webp" height="130" alt="令"></a> | **令**<br>Ling<br>`ling` | **「崖高梦远」**<br>国家地理 | 黑色短装、深蓝长袍、蓝色腰带与黑靴 | [资料](https://prts.wiki/w/%E4%BB%A4) |
+| <a href="previews/skadi-the-corrupting-heart.webp"><img src="previews/thumbs/skadi-the-corrupting-heart.webp" height="130" alt="浊心斯卡蒂"></a> | **浊心斯卡蒂**<br>Skadi the Corrupting Heart<br>`skadi-the-corrupting-heart` | **「红女爵」**<br>命途迭代/II | 黑荆棘冠、红与银紫拼色胸衣、红黑尖摆长裙、银色镂空链饰与红手套 | [资料](https://prts.wiki/w/%E6%B5%8A%E5%BF%83%E6%96%AF%E5%8D%A1%E8%92%82) |
+| <a href="previews/ling.webp"><img src="previews/thumbs/ling.webp" height="130" alt="令"></a> | **令**<br>Ling<br>`ling` | **「崖高梦远」**<br>国家地理 | 黑色交叉吊带上衣、浅蓝结饰腰巾、黑短裤、深靛长外套与黑色短靴 | [资料](https://prts.wiki/w/%E4%BB%A4) |
 | <a href="previews/silence-the-paradigmatic.webp"><img src="previews/thumbs/silence-the-paradigmatic.webp" height="130" alt="淬羽赫默"></a> | **淬羽赫默**<br>Silence the Paradigmatic<br>`silence-the-paradigmatic` | **「栖息」**<br>时代/XXXII | 深蓝上衣、古铜披袖、黑褶长裙与棕色系带靴 | [资料](https://prts.wiki/w/%E6%B7%AC%E7%BE%BD%E8%B5%AB%E9%BB%98) |
 | <a href="previews/virtuosa.webp"><img src="previews/thumbs/virtuosa.webp" height="130" alt="塑心"></a> | **塑心**<br>Virtuosa<br>`virtuosa` | **「无我唯识」**<br>忒斯特收藏/XIII | 黑晶小冠、黑紫蕾丝短裙与拖尾 | [资料](https://prts.wiki/w/%E5%A1%91%E5%BF%83) |
 | <a href="previews/civilight-eterna.webp"><img src="previews/thumbs/civilight-eterna.webp" height="130" alt="魔王"></a> | **魔王**<br>Civilight Eterna<br>`civilight-eterna` | **「追悼」**<br>时代/XLIX | 黑色哥特花冠、黑缎蕾丝长裙与白色羽翼 | [资料](https://prts.wiki/w/%E9%AD%94%E7%8E%8B) |
@@ -152,4 +152,4 @@
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 干员 | 装扮 | 服饰 | 出处 |
 | :---: | --- | --- | --- | --- |
-| <a href="previews/arknights-endfield-si.webp"><img src="previews/thumbs/arknights-endfield-si.webp" height="130" alt="祀"></a> | **祀**<br>Si<br>`arknights-endfield-si` | **默认服装** | 蓝白双排扣短裙、黑色披肩、深蓝长手套与短靴 | [资料](https://endfield.gg/operators/si/) |
+| <a href="previews/arknights-endfield-si.webp"><img src="previews/thumbs/arknights-endfield-si.webp" height="130" alt="祀"></a> | **祀**<br>Si<br>`arknights-endfield-si` | **默认服装** | 灰白无袖短裙、黑绿宽袖外套配黄色绳结、宝蓝长手套、灰袜与黑色乐福鞋 | [资料](https://endfield.gg/operators/si/) |
