@@ -12,6 +12,12 @@ This repository holds the published v2 pets. Read this file, `pets.json` and the
 - If an outfit has no confirmed official English name, leave `outfit.en` as `null`. Do not invent one.
 - Do not add codex-pets.net links or publish there. Do not invent share links.
 
+## Installer
+
+- `install.py` uses only the Python standard library. It installs all pets, whole classes or named pets. Without arguments it serves `assets/picker.html` on 127.0.0.1; `--text` asks in the terminal instead. It skips pets that are already there and never overwrites them.
+- Keep the picker local: bind to 127.0.0.1, check the Host header and require the token for API calls. Keep its Chinese and English text in step.
+- Test it with `--dest` and a temporary folder, never with the real pets folder.
+
 ## Artwork
 
 - Sheets are 1536 × 2288 lossless WebP with a transparent background. Check the decoded pixels after converting.

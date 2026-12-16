@@ -27,9 +27,35 @@
 > [!IMPORTANT]
 > 应用发现新宠物后，会自动把它上传到当前登录的账号，设置页里没有删除按钮。请先确认登录的是你想用的账号，并且只部署要用的干员。
 
-### 部署一名干员
+### 选择部署或全员部署
 
-不用下载整个仓库。把第一行的代号换成[档案](CATALOG.zh-CN.md)里的代号，然后在 macOS 或 Linux 终端运行：
+需要 Python 3。先下载仓库，再启动安装脚本：
+
+```bash
+git clone --depth 1 https://github.com/xiaotwu/arknights-codex-pets.git
+cd arknights-codex-pets
+python3 install.py
+```
+
+浏览器会打开选择页面，列出全部干员。鼠标停留可看动作，点一下选中，再点**部署**一起安装。可以选中整个职业、搜索到的全部干员，或者一次选中 83 名。页面只在你的电脑上运行，点**完成并退出**或在终端按 Ctrl+C 即可关闭。
+
+也可以直接写明要部署谁：
+
+| 命令 | 部署 |
+| --- | --- |
+| `python3 install.py 铃兰 mudrock "Texas the Omertosa"` | 指定的干员，可用代号、中文名或英文名 |
+| `python3 install.py --class 近卫 --class 医疗` | 整个职业，也可以写`终末地` |
+| `python3 install.py --all` | 全部 83 名，也会全部上传到你的账号 |
+
+- `--text`：不打开页面，在终端里按编号选择。
+- `--list`：查看全部代号。
+- `--dest 路径`：改用其他宠物文件夹，供支持同一 v2 格式的其他工具使用。
+
+Windows 请把 `python3` 换成 `py -3`。已有的干员会跳过，不会被覆盖。
+
+### 不下载仓库，只部署一名
+
+把第一行的代号换成[档案](CATALOG.zh-CN.md)里的代号，然后在 macOS 或 Linux 终端运行：
 
 ```bash
 id=suzuran
@@ -37,22 +63,6 @@ dir="${CODEX_HOME:-$HOME/.codex}/pets/$id"
 url="https://raw.githubusercontent.com/xiaotwu/arknights-codex-pets/main/pets/$id"
 mkdir -p "$dir" && curl -fsSL "$url/pet.json" -o "$dir/pet.json" && curl -fsSL "$url/spritesheet.webp" -o "$dir/spritesheet.webp"
 ```
-
-### 编组部署
-
-需要 Python 3。干员可以用代号、中文名或英文名指定：
-
-```bash
-git clone --depth 1 https://github.com/xiaotwu/arknights-codex-pets.git
-cd arknights-codex-pets
-python3 install.py 铃兰 泥岩 texas-the-omertosa
-```
-
-- `python3 install.py --list`：查看全部代号。
-- `python3 install.py --all`：部署全部 83 名，也会全部上传到你的账号。
-- `--dest 路径`：改用其他宠物文件夹。
-
-Windows 请把 `python3` 换成 `py -3`。安装脚本不会覆盖已有的干员。
 
 ### 选择出战
 

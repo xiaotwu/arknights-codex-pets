@@ -27,9 +27,35 @@ These are fan-made *Arknights* and *Arknights: Endfield* pets for the Codex and 
 > [!IMPORTANT]
 > When the app finds a new pet, it uploads it to the account you are signed in to, and the settings page has no delete button. Check which account is active first, and deploy only the operators you want.
 
-### One operator
+### Choose or deploy everyone
 
-You don't need the whole repository. Put a codename from the [operator files](CATALOG.md) on the first line, then run this in a macOS or Linux terminal:
+This needs Python 3. Download the repository and start the installer:
+
+```bash
+git clone --depth 1 https://github.com/xiaotwu/arknights-codex-pets.git
+cd arknights-codex-pets
+python3 install.py
+```
+
+A page opens in your browser with every operator. Hover to see them move, click to select, and press **Deploy** to install them together. You can select a whole class, everything a search finds, or all 83 at once. The page runs only on your computer. Close it with **Finish and quit**, or press Ctrl+C in the terminal.
+
+You can also say what you want directly:
+
+| Command | Deploys |
+| --- | --- |
+| `python3 install.py suzuran 泥岩 "Texas the Omertosa"` | the operators you name, by codename, English name or Chinese name |
+| `python3 install.py --class Guard --class Medic` | whole classes; `Endfield` works too |
+| `python3 install.py --all` | all 83, which also uploads all 83 to your account |
+
+- `--text` gives you a numbered list in the terminal instead of the page.
+- `--list` shows every codename.
+- `--dest PATH` uses a different pets folder, for other tools that read the same v2 format.
+
+On Windows, use `py -3` instead of `python3`. Operators you already have are skipped, never overwritten.
+
+### One operator without the repository
+
+Put a codename from the [operator files](CATALOG.md) on the first line, then run this in a macOS or Linux terminal:
 
 ```bash
 id=suzuran
@@ -37,22 +63,6 @@ dir="${CODEX_HOME:-$HOME/.codex}/pets/$id"
 url="https://raw.githubusercontent.com/xiaotwu/arknights-codex-pets/main/pets/$id"
 mkdir -p "$dir" && curl -fsSL "$url/pet.json" -o "$dir/pet.json" && curl -fsSL "$url/spritesheet.webp" -o "$dir/spritesheet.webp"
 ```
-
-### A squad
-
-This needs Python 3. Name operators by codename, English name or Chinese name:
-
-```bash
-git clone --depth 1 https://github.com/xiaotwu/arknights-codex-pets.git
-cd arknights-codex-pets
-python3 install.py suzuran mudrock "Texas the Omertosa"
-```
-
-- `python3 install.py --list` shows every codename.
-- `python3 install.py --all` deploys all 83, which also uploads all 83 to your account.
-- `--dest PATH` uses a different pets folder.
-
-On Windows, use `py -3` instead of `python3`. The installer never overwrites an operator you already have.
 
 ### Put them on duty
 
